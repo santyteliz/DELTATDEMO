@@ -54,7 +54,7 @@ Entregables:
     - El formulario valida los datos pero es una demo: no envía.
     - Elegir una unidad en cualquier botón la deja preseleccionada en el formulario.
 11. **Footer.** Lleva la marca grande y los créditos de las fotos.
-12. **Celular.** Barra fija abajo con WhatsApp y Cotizar.
+12. **WhatsApp.** Burbuja flotante animada abajo a la derecha, en celular y desktop.
 
 ## Reglas de contenido aplicadas
 
