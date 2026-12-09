@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es-AR" class="js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía visual | DeltaT</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#141312">
+  <link rel="icon" href="/brand/favicon/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/guia.js"></script>
+</head>
+<body>
+  <header class="border-b border-linea">
+    <div class="wrap h-[var(--header-h)] flex items-center gap-4">
+      <a href="/" class="flex items-center gap-3" aria-label="Volver al sitio">
+        <img src="/brand/svg/deltat-isotipo-oscuro.svg" alt="" width="36" height="33">
+        <span class="text-[1.3rem] font-extrabold uppercase leading-none" style="font-variation-settings:'wdth' 70">DeltaT</span>
+      </a>
+      <span class="meta text-polvo ml-2">Guía visual, fase 3</span>
+      <a href="/" class="ml-auto link-subrayado font-semibold">Ver la home</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap pt-20 pb-16">
+      <h1 class="display display-xl max-w-[12ch]">Industrial, preciso, con el delta como firma</h1>
+      <p class="bajada mt-8 text-cal/80">Cómo se ve y se mueve el sitio nuevo. Todo sale de tres cosas que DeltaT ya tiene: el triángulo rojo del logo, el grafito de la "t" y el material de obra.</p>
+      <nav class="mt-10 flex flex-wrap gap-2" aria-label="Secciones de la guía">
+        <a class="filtro" href="#color">Color</a>
+        <a class="filtro" href="#tipografia">Tipografía</a>
+        <a class="filtro" href="#componentes">Componentes</a>
+        <a class="filtro" href="#fotografia">Fotografía</a>
+        <a class="filtro" href="#movimiento">Movimiento</a>
+      </nav>
+    </section>
+
+    <!-- Color -->
+    <section id="color" class="wrap py-16 border-t border-linea">
+      <div class="grid lg:grid-cols-[1fr_2.2fr] gap-10">
+        <div>
+          <h2 class="display display-l">Color</h2>
+          <p class="mt-5 text-polvo max-w-sm">El rojo y el grafito salen del logo vectorizado. El fondo oscuro es carbón, no negro: con fotos de obra se ve más cálido. El hormigón da secciones claras sin ir al blanco puro.</p>
+        </div>
+        <ul class="grid sm:grid-cols-2 xl:grid-cols-4 gap-[6px]">
+          <li class="bg-carbon p-5 min-h-44 flex flex-col justify-end shadow-[inset_0_0_0_1px_var(--color-linea)]"><p class="titulo-s">Carbón</p><p class="meta text-polvo">#141312. Fondo principal</p></li>
+          <li class="bg-grafito p-5 min-h-44 flex flex-col justify-end"><p class="titulo-s">Grafito</p><p class="meta text-cal/70">#373435. La "t" del logo</p></li>
+          <li class="bg-hormigon text-carbon p-5 min-h-44 flex flex-col justify-end"><p class="titulo-s">Hormigón</p><p class="meta text-polvo-osc">#E6E4E0. Secciones claras</p></li>
+          <li class="bg-cal text-carbon p-5 min-h-44 flex flex-col justify-end"><p class="titulo-s">Cal</p><p class="meta text-polvo-osc">#F6F5F2. Texto sobre oscuro</p></li>
+          <li class="bg-delta p-5 min-h-44 flex flex-col justify-end sm:col-span-2"><p class="titulo-s">Delta</p><p class="meta">#EE3537. Rojo del logo. Gráficos, íconos y títulos grandes sobre carbón (4,6:1)</p></li>
+          <li class="bg-accion p-5 min-h-44 flex flex-col justify-end sm:col-span-2"><p class="titulo-s">Acción</p><p class="meta">#D42A2D. Botones con texto blanco (5:1, cumple WCAG AA)</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Type -->
+    <section id="tipografia" class="wrap py-16 border-t border-linea">
+      <div class="grid lg:grid-cols-[1fr_2.2fr] gap-10">
+        <div>
+          <h2 class="display display-l">Tipografía</h2>
+          <p class="mt-5 text-polvo max-w-sm">Una sola familia, Archivo, usada en dos anchos. Condensada y pesada para títulos, como la rotulación de maquinaria y carteles de obra. Normal para leer. Licencia libre (SIL OFL), servida desde el propio sitio.</p>
+        </div>
+        <div class="grid gap-10">
+          <div class="border-t border-linea pt-4">
+            <p class="meta text-polvo mb-3">Display XL. Ancho 62, peso 800, mayúsculas. Solo el título del hero.</p>
+            <p class="display display-xl">Obra en marcha</p>
+          </div>
+          <div class="border-t border-linea pt-4">
+            <p class="meta text-polvo mb-3">Display L. Títulos de sección.</p>
+            <p class="display display-l">Seis unidades de negocio</p>
+          </div>
+          <div class="border-t border-linea pt-4">
+            <p class="meta text-polvo mb-3">Display M. Títulos de unidad y bloques.</p>
+            <p class="display display-m">Naval y fluvial</p>
+          </div>
+          <div class="border-t border-linea pt-4">
+            <p class="meta text-polvo mb-3">Título S. Ancho 80, peso 700. Tarjetas y datos.</p>
+            <p class="titulo-s">Reparación de barco arenero</p>
+          </div>
+          <div class="border-t border-linea pt-4 grid md:grid-cols-2 gap-8">
+            <div>
+              <p class="meta text-polvo mb-3">Bajada. 17 a 20 px, interlineado 1,55.</p>
+              <p class="bajada">Venta mayorista de materiales, construcción y mantenimiento, maquinaria vial y servicios navales y fluviales.</p>
+            </div>
+            <div>
+              <p class="meta text-polvo mb-3">Texto. 17 px, interlineado 1,6, hasta 70 caracteres por línea.</p>
+              <p>Reparación de embarcaciones a bordo y en puerto: cascos, estructuras, motores, propulsión y sistemas eléctricos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Components -->
+    <section id="componentes" class="wrap py-16 border-t border-linea">
+      <div class="grid lg:grid-cols-[1fr_2.2fr] gap-10">
+        <div>
+          <h2 class="display display-l">Componentes</h2>
+          <p class="mt-5 text-polvo max-w-sm">Bordes casi rectos (2 px), sin sombras. Las esquinas marcadas del formulario remiten a las estacas de replanteo.</p>
+        </div>
+        <div class="grid gap-12">
+          <div>
+            <p class="meta text-polvo mb-4">Botones. Al pasar el mouse, el relleno sube como un nivel.</p>
+            <div class="flex flex-wrap gap-3">
+              <a href="#" class="btn" data-magnetic>Pedir cotización</a>
+              <a href="#" class="btn btn-linea" data-magnetic>Conocé nuestras unidades</a>
+              <a href="#" class="btn btn-oscuro" data-magnetic>Escribir por WhatsApp</a>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-8">
+            <div>
+              <p class="meta text-polvo mb-4">Etiqueta de área nueva</p>
+              <span class="tag-nuevo">Nuevo</span>
+            </div>
+            <div>
+              <p class="meta text-polvo mb-4">Urgencias (en el header)</p>
+              <span class="urgencias"><span class="pulso" aria-hidden="true"></span>Urgencias: DeltaT Express</span>
+            </div>
+          </div>
+          <div>
+            <p class="meta text-polvo mb-4">Filtros de proyectos</p>
+            <div class="flex flex-wrap gap-2"><button class="filtro" aria-pressed="true">Todos<span class="cuenta">5</span></button><button class="filtro" aria-pressed="false">Ferroviario<span class="cuenta">4</span></button><button class="filtro" aria-pressed="false">Naval y fluvial<span class="cuenta">1</span></button></div>
+          </div>
+          <div>
+            <p class="meta text-polvo mb-4">Dato pendiente. Se ve en la demo y se completa desde el panel antes de publicar.</p>
+            <p>Horario de urgencias: <span class="confirmar">horario real de DeltaT Express</span></p>
+          </div>
+          <div>
+            <p class="meta text-polvo mb-4">Campos del formulario</p>
+            <div class="esquinas p-8 bg-grafito-2 grid sm:grid-cols-2 gap-7"><span class="esq-b" aria-hidden="true"></span>
+              <div class="campo"><label for="g1">Nombre</label><input id="g1" placeholder="Tu nombre"></div>
+              <div class="campo"><label for="g2">¿Qué necesitás?</label><select id="g2"><option>Materiales</option><option>Maquinaria vial</option></select></div>
+            </div>
+          </div>
+          <div>
+            <p class="meta text-polvo mb-4">Íconos de línea, trazo 1,5 px recto. Un trazo en rojo por ícono.</p>
+            <div class="flex gap-8">
+              <svg class="icono-linea w-14 h-14" viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="30" width="20" height="20"/><rect x="30" y="30" width="20" height="20"/><rect x="18" y="8" width="20" height="20" class="acento"/></svg>
+              <svg class="icono-linea w-14 h-14" viewBox="0 0 56 56" aria-hidden="true"><path d="M4 38c6 0 6-4 12-4s6 4 12 4 6-4 12-4 6 4 12 4" class="acento"/><path d="M4 48c6 0 6-4 12-4s6 4 12 4 6-4 12-4 6 4 12 4"/><polyline points="10 26 28 8 46 26"/></svg>
+              <svg class="icono-linea w-14 h-14" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="30" r="20"/><polyline points="28 18 28 30 36 36" class="acento"/><line x1="22" y1="6" x2="34" y2="6"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photography -->
+    <section id="fotografia" class="wrap py-16 border-t border-linea">
+      <div class="grid lg:grid-cols-[1fr_2.2fr] gap-10">
+        <div>
+          <h2 class="display display-l">Fotografía</h2>
+          <p class="mt-5 text-polvo max-w-sm">Luz natural, horas bajas, escala real de la máquina y del río. Nada de gente posando ni oficinas.</p>
+        </div>
+        <div class="grid gap-8">
+          <div class="grid sm:grid-cols-3 gap-[6px]">
+            <img-r src="stock/naval-fluvial/naval-draga-refulado" alt="Draga trabajando en un río" sizes="(min-width:640px) 22vw, 100vw" class="aspect-[4/5] object-cover w-full"></img-r>
+            <img-r src="stock/maquinaria/maquinaria-motoniveladora" alt="Motoniveladora sobre camino de tierra" sizes="(min-width:640px) 22vw, 100vw" class="aspect-[4/5] object-cover w-full"></img-r>
+            <img-r src="stock/materiales/materiales-hierros-barras" alt="Barras de hierro acopiadas" sizes="(min-width:640px) 22vw, 100vw" class="aspect-[4/5] object-cover w-full"></img-r>
+          </div>
+          <ul class="grid sm:grid-cols-2 gap-x-8 gap-y-4">
+            <li class="border-t border-linea pt-3"><p class="titulo-s">Fotos propias primero</p><p class="text-polvo mt-1">Las obras de DeltaT van en Proyectos, con su descripción real. Se recortó la marca de agua del celular.</p></li>
+            <li class="border-t border-linea pt-3"><p class="titulo-s">Stock solo de ambiente</p><p class="text-polvo mt-1">Unsplash y Pexels, uso comercial libre. Nunca se presentan como obras, equipos o flota de DeltaT.</p></li>
+            <li class="border-t border-linea pt-3"><p class="titulo-s">Formatos modernos</p><p class="text-polvo mt-1">AVIF y WebP en cuatro tamaños, con JPG de respaldo. El navegador elige el más liviano.</p></li>
+            <li class="border-t border-linea pt-3"><p class="titulo-s">Video corto y liviano</p><p class="text-polvo mt-1">Hero de 14 s en 3,4 MB (1,4 MB en celular). Se carga después de la foto y no se carga si el usuario ahorra datos.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motion -->
+    <section id="movimiento" class="wrap py-16 border-t border-linea">
+      <div class="grid lg:grid-cols-[1fr_2.2fr] gap-10">
+        <div>
+          <h2 class="display display-l">Movimiento</h2>
+          <p class="mt-5 text-polvo max-w-sm">Un solo momento grande, el resto responde a lo que hace el usuario. Si el sistema pide reducir movimiento, todo queda quieto.</p>
+        </div>
+        <div class="grid gap-8">
+          <div class="grid sm:grid-cols-[220px_1fr] gap-6 items-center border-t border-linea pt-6">
+            <button class="demo-delta relative aspect-[4/3] bg-grafito-2 overflow-hidden" aria-label="Repetir la animación de apertura" data-demo-delta>
+              <span class="absolute inset-0" data-demo-delta-img><img-r src="stock/hero/hero-obra-aerea-atardecer" alt="" sizes="220px" class="w-full h-full object-cover"></img-r></span>
+            </button>
+            <div>
+              <p class="titulo-s">Apertura desde el delta</p>
+              <p class="text-polvo mt-1">La imagen del hero se abre desde el triángulo del logo hasta cubrir la pantalla. Es la firma del sitio. Tocá el cuadro para verla de nuevo.</p>
+            </div>
+          </div>
+          <ul class="grid sm:grid-cols-2 gap-x-8 gap-y-4">
+            <li class="border-t border-linea pt-3"><p class="titulo-s">Unidades en acordeón</p><p class="text-polvo mt-1">Al pasar el mouse, la unidad se abre, se colorea y arranca su video.</p></li>
+            <li class="border-t border-linea pt-3"><p class="titulo-s">Fotos de proyectos</p><p class="text-polvo mt-1">Aparecen subiendo desde la base, como un triángulo que se completa.</p></li>
+            <li class="border-t border-linea pt-3"><p class="titulo-s">Cinta de áreas</p><p class="text-polvo mt-1">Avanza sola y acelera en la dirección del scroll.</p></li>
+            <li class="border-t border-linea pt-3"><p class="titulo-s">Curva única</p><p class="text-polvo mt-1">Arranque rápido y frenado suave (power3.out). Duraciones entre 0,35 y 1,5 s.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap py-10 border-t border-linea meta text-polvo flex flex-wrap justify-between gap-4">
+    <p>Guía visual de la demo. No se indexa en buscadores.</p>
+    <a class="link-subrayado" href="/">Volver a la home</a>
+  </footer>
+</body>
+</html>

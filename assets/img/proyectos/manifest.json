@@ -1,0 +1,311 @@
+{
+ "construccion-pasarelas-viaducto-once": [
+  {
+   "name": "construccion-pasarelas-viaducto-once-01",
+   "widths": [
+    640,
+    1024,
+    1196
+   ],
+   "ratio": 1.208,
+   "cropped": true
+  },
+  {
+   "name": "construccion-pasarelas-viaducto-once-02",
+   "widths": [
+    640,
+    1024,
+    1196
+   ],
+   "ratio": 1.208,
+   "cropped": true
+  },
+  {
+   "name": "construccion-pasarelas-viaducto-once-03",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "construccion-pasarelas-viaducto-once-04",
+   "widths": [
+    640,
+    1024,
+    1196
+   ],
+   "ratio": 1.208,
+   "cropped": true
+  },
+  {
+   "name": "construccion-pasarelas-viaducto-once-05",
+   "widths": [
+    640,
+    1024,
+    1196
+   ],
+   "ratio": 1.208,
+   "cropped": true
+  }
+ ],
+ "refugio-estacion-marcos-paz": [
+  {
+   "name": "refugio-estacion-marcos-paz-01",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.748,
+   "cropped": false
+  },
+  {
+   "name": "refugio-estacion-marcos-paz-02",
+   "widths": [
+    640,
+    1024,
+    1196
+   ],
+   "ratio": 1.338,
+   "cropped": false
+  },
+  {
+   "name": "refugio-estacion-marcos-paz-03",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.75,
+   "cropped": false
+  },
+  {
+   "name": "refugio-estacion-marcos-paz-04",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.75,
+   "cropped": false
+  },
+  {
+   "name": "refugio-estacion-marcos-paz-05",
+   "widths": [
+    640,
+    864
+   ],
+   "ratio": 1.778,
+   "cropped": false
+  }
+ ],
+ "reparacion-barco-arenero": [
+  {
+   "name": "reparacion-barco-arenero-01",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "reparacion-barco-arenero-02",
+   "widths": [
+    640,
+    1024,
+    1196
+   ],
+   "ratio": 1.208,
+   "cropped": true
+  },
+  {
+   "name": "reparacion-barco-arenero-03",
+   "widths": [
+    640,
+    1024,
+    1196
+   ],
+   "ratio": 1.208,
+   "cropped": true
+  },
+  {
+   "name": "reparacion-barco-arenero-04",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "reparacion-barco-arenero-05",
+   "widths": [
+    640,
+    1024,
+    1196
+   ],
+   "ratio": 1.208,
+   "cropped": true
+  },
+  {
+   "name": "reparacion-barco-arenero-06",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "reparacion-barco-arenero-casco-recorte",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.606,
+   "cropped": false
+  }
+ ],
+ "restauracion-bateadora-plasser-theurer": [
+  {
+   "name": "restauracion-bateadora-plasser-theurer-01",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "restauracion-bateadora-plasser-theurer-02",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "restauracion-bateadora-plasser-theurer-03",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "restauracion-bateadora-plasser-theurer-04",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "restauracion-bateadora-plasser-theurer-05",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "restauracion-bateadora-plasser-theurer-06",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.451,
+   "cropped": false
+  },
+  {
+   "name": "restauracion-bateadora-plasser-theurer-07",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.651,
+   "cropped": true
+  },
+  {
+   "name": "restauracion-bateadora-plasser-theurer-08",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.451,
+   "cropped": false
+  },
+  {
+   "name": "restauracion-bateadora-plasser-theurer-09",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.451,
+   "cropped": false
+  }
+ ],
+ "restauracion-perfiladora-plasser-theurer": [
+  {
+   "name": "restauracion-perfiladora-plasser-theurer-01",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.451,
+   "cropped": false
+  },
+  {
+   "name": "restauracion-perfiladora-plasser-theurer-02",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.451,
+   "cropped": false
+  },
+  {
+   "name": "restauracion-perfiladora-plasser-theurer-03",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.451,
+   "cropped": false
+  },
+  {
+   "name": "restauracion-perfiladora-plasser-theurer-04",
+   "widths": [
+    640,
+    1024,
+    1600
+   ],
+   "ratio": 0.451,
+   "cropped": false
+  }
+ ]
+}

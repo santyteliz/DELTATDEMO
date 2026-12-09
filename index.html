@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeltaT | Materiales, construcción, maquinaria y servicios navales en Tigre</title>
+  <meta name="description" content="Venta mayorista de materiales de construcción, obra civil y mantenimiento, alquiler de maquinaria vial y servicios navales y fluviales. Base en Tigre, Buenos Aires.">
+  <meta name="theme-color" content="#141312">
+  <link rel="icon" href="/brand/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/brand/favicon/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/brand/favicon/apple-touch-icon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DeltaT | Construimos, abastecemos y movemos lo que tu proyecto necesita">
+  <meta property="og:description" content="Materiales, construcción, maquinaria vial, servicios navales y fluviales, logística y energía. Base en Tigre, Buenos Aires.">
+  <meta property="og:image" content="/brand/og/og-default-1200x630.jpg">
+  <meta property="og:locale" content="es_AR">
+  <link rel="preload" as="image" href="/video/stock/hero-reel-poster.webp" type="image/webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "DeltaT",
+    "description": "Venta mayorista de materiales de construcción, construcción y mantenimiento, maquinaria vial y servicios navales y fluviales.",
+    "image": "/brand/og/og-default-1200x630.jpg",
+    "email": "dtconstrucciones.adm@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Tigre", "addressRegion": "Buenos Aires", "addressCountry": "AR" },
+    "openingHours": "Mo-Fr 08:00-17:00",
+    "sameAs": ["https://www.instagram.com/deltatconstrucciones/"]
+  }
+  </script>
+  <script>
+    // First visit shows the short preloader; later visits skip it.
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) d.classList.add('no-motion', 'no-intro');
+      else if (sessionStorage.getItem('dt-visto')) d.classList.add('ya-visto');
+    })();
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[200] focus:bg-cal focus:text-carbon focus:px-4 focus:py-2">Ir al contenido</a>
+
+  <!-- Preloader: logo and a red level line, at most 1.5 s, first visit only -->
+  <div class="preloader" aria-hidden="true">
+    <div class="grid justify-items-center">
+      <img src="/brand/svg/deltat-isotipo-oscuro.svg" alt="" width="88" height="82" class="pre-logo">
+      <div class="barra"><span></span></div>
+    </div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ============================================================ Header -->
+  <header class="header" data-header>
+    <div class="wrap h-full flex items-center gap-6">
+      <a href="/" class="flex items-center gap-3 shrink-0" aria-label="DeltaT, inicio">
+        <img src="/brand/svg/deltat-isotipo-oscuro.svg" alt="" width="40" height="37">
+        <span class="text-[1.45rem] font-extrabold uppercase leading-none" style="font-variation-settings:'wdth' 70">DeltaT</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 ml-6" aria-label="Principal">
+        <button class="nav-link inline-flex items-center gap-1.5" aria-expanded="false" aria-controls="mega" data-mega-btn>
+          Unidades de negocio
+          <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+        <a class="nav-link" href="#proyectos">Proyectos</a>
+        <a class="nav-link" href="#empresa">Empresa</a>
+        <a class="nav-link" href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="ml-auto hidden lg:flex items-center gap-7">
+        <a href="#express" class="urgencias link-subrayado"><span class="pulso" aria-hidden="true"></span>Urgencias: DeltaT Express</a>
+        <a href="#contacto" class="btn" data-magnetic>Pedir cotización</a>
+      </div>
+
+      <button class="hamburguesa ml-auto lg:hidden" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú" data-menu-btn>
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mega menu -->
+    <div class="mega" id="mega" data-mega>
+      <div class="wrap py-8 grid lg:grid-cols-[1fr_2.4fr] gap-10">
+        <div class="max-w-xs">
+          <p class="display display-m">Seis unidades, una sola empresa.</p>
+          <p class="mt-4 text-polvo">Desde los materiales hasta el traslado de equipos, con una única coordinación.</p>
+        </div>
+        <ul class="grid grid-cols-2 xl:grid-cols-3 gap-2">
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="0"><span class="foto"><img-r src="stock/materiales/materiales-ladrillos-pila" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">01</span> <span class="titulo-s block">Materiales</span><span class="meta text-polvo">Venta mayorista para obra</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="1"><span class="foto"><img-r src="stock/construccion/construccion-steel-framing-nave" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">02</span> <span class="titulo-s block">Construcción</span><span class="meta text-polvo">Obra, mantenimiento y herrería</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="2"><span class="foto"><img-r src="stock/maquinaria/maquinaria-excavadora-obra" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">03</span> <span class="titulo-s block">Maquinaria vial</span><span class="meta text-polvo">Alquiler y movimiento de suelo</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="3"><span class="foto"><img-r src="stock/naval-fluvial/naval-draga-grua-barcaza" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">04</span> <span class="titulo-s block">Naval y fluvial</span><span class="meta text-polvo">Embarcaciones, muelles y refulado</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="4"><span class="foto"><img-r src="stock/logistica/logistica-camion-estepa" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">05</span> <span class="titulo-s block">Logística</span><span class="meta text-polvo">Transporte de cargas y equipos</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="5"><span class="foto"><img-r src="stock/energia/energia-equipo-perforacion-atardecer" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">06</span> <span class="titulo-s block">Energía e industria</span><span class="meta text-polvo">Vaca Muerta y Sierra Grande</span></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="menu-movil lg:hidden" id="menu-movil" data-menu-movil>
+    <nav aria-label="Menú móvil">
+      <p class="meta text-polvo mb-3">Unidades de negocio</p>
+      <ul class="grid gap-1 mb-8">
+        <li><a href="#unidades" data-ir-unidad="0" class="flex items-baseline gap-4 py-2 display display-m"><span class="num text-delta text-base">01</span>Materiales</a></li>
+        <li><a href="#unidades" data-ir-unidad="1" class="flex items-baseline gap-4 py-2 display display-m"><span class="num text-delta text-base">02</span>Construcción</a></li>
+        <li><a href="#unidades" data-ir-unidad="2" class="flex items-baseline gap-4 py-2 display display-m"><span class="num text-delta text-base">03</span>Maquinaria vial</a></li>
+        <li><a href="#unidades" data-ir-unidad="3" class="flex items-baseline gap-4 py-2 display display-m"><span class="num text-delta text-base">04</span>Naval y fluvial</a></li>
+        <li><a href="#unidades" data-ir-unidad="4" class="flex items-baseline gap-4 py-2 display display-m"><span class="num text-delta text-base">05</span>Logística</a></li>
+        <li><a href="#unidades" data-ir-unidad="5" class="flex items-baseline gap-4 py-2 display display-m"><span class="num text-delta text-base">06</span>Energía</a></li>
+      </ul>
+      <ul class="grid gap-3 border-t border-linea pt-6 text-xl">
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#empresa">Empresa</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#express" class="urgencias text-xl"><span class="pulso" aria-hidden="true"></span>Urgencias: DeltaT Express</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="contenido">
+    <!-- ============================================================ Hero -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-media" data-hero-media>
+        <img src="/video/stock/hero-reel-poster.webp" alt="" fetchpriority="high" width="1920" height="1080">
+        <video class="absolute inset-0" muted loop playsinline preload="none" aria-hidden="true" data-hero-video
+               data-src="/video/stock/hero-reel-1080.mp4" poster="/video/stock/hero-reel-poster.webp"></video>
+      </div>
+
+      <div class="relative z-10 wrap min-h-[100svh] flex flex-col justify-end pt-[calc(var(--header-h)+2rem)] pb-8 lg:pb-10">
+        <h1 id="hero-titulo" class="hero-titulo display display-xl max-w-[17ch]" data-hero-titulo>
+          Construimos, abastecemos y movemos lo que tu proyecto necesita.
+        </h1>
+        <div class="mt-8 lg:mt-10 grid lg:grid-cols-[1fr_auto] gap-8 items-end">
+          <div data-hero-resto>
+            <p class="bajada text-cal/85">Venta mayorista de materiales, construcción y mantenimiento, maquinaria vial y servicios navales y fluviales. Una sola empresa, con base en Tigre.</p>
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a href="#contacto" class="btn" data-magnetic>Pedir cotización</a>
+              <a href="#unidades" class="btn btn-linea" data-magnetic>Conocé nuestras unidades</a>
+            </div>
+          </div>
+          <div class="hidden lg:flex items-end gap-10" data-hero-resto>
+            <dl class="meta text-cal/70 text-right">
+              <dt class="sr-only">Base operativa</dt>
+              <dd>Base operativa en Tigre, Buenos Aires</dd>
+              <dd class="num text-cal text-[0.95rem] mt-1">34°25′35″ S&ensp;58°34′47″ O</dd>
+            </dl>
+            <div class="scroll-indicador" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Marquee -->
+    <section class="py-10 lg:py-14 border-b border-linea" aria-label="Áreas de trabajo">
+      <div class="marquee" data-marquee>
+        <div class="marquee-pista" data-marquee-pista>
+          <span class="marquee-item">Materiales<span class="delta"></span></span>
+          <span class="marquee-item">Construcción<span class="delta"></span></span>
+          <span class="marquee-item">Maquinaria<span class="delta"></span></span>
+          <span class="marquee-item">Naval<span class="delta"></span></span>
+          <span class="marquee-item">Fluvial<span class="delta"></span></span>
+          <span class="marquee-item">Logística<span class="delta"></span></span>
+          <span class="marquee-item">Energía<span class="delta"></span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Business units -->
+    <section id="unidades" class="seccion" aria-labelledby="unidades-titulo">
+      <div class="wrap">
+        <div class="grid lg:grid-cols-[1.3fr_1fr] gap-8 items-end mb-12 lg:mb-16">
+          <h2 id="unidades-titulo" class="display display-l" data-lineas>Seis unidades de negocio, una misma marca</h2>
+          <p class="bajada text-polvo lg:justify-self-end">Cada unidad funciona sola o en conjunto. Elegí por dónde empezar: abastecimiento, obra, equipos, agua, transporte o energía.</p>
+        </div>
+
+        <div class="unidades" data-unidades>
+          <article class="unidad is-activa" tabindex="0" data-unidad aria-labelledby="u1">
+            <div class="unidad-foto"><img-r src="stock/materiales/materiales-ladrillos-pila" alt="" sizes="(min-width:1024px) 60vw, 100vw"></img-r><video muted loop playsinline preload="none" aria-hidden="true" class="absolute inset-0" data-src="/video/stock/materiales-excavadora-carga-volcador-720.mp4"></video></div>
+            <span class="unidad-num num">01</span>
+            <span class="unidad-vertical" aria-hidden="true">Materiales</span>
+            <div class="unidad-cuerpo">
+              <h3 id="u1" class="display display-m">Materiales</h3>
+              <p class="mt-3 text-cal/85 max-w-md">Venta mayorista de materiales para la construcción, con entrega en obra o en tu corralón.</p>
+              <ul class="lista mt-5 grid sm:grid-cols-2 gap-x-6">
+                <li>Áridos: arena, tierra y piedra partida</li><li>Cementos, cales, morteros y adhesivos</li>
+                <li>Ladrillos y bloques portantes</li><li>Hierros y mallas</li>
+                <li>Cerámicos, porcelanatos y flotantes</li><li>Plomería: agua, gas y cloacas</li>
+              </ul>
+              <a href="#contacto" data-unidad-form="Materiales" class="mt-6 inline-flex items-center gap-2 font-semibold link-subrayado">Pedir precios <svg class="flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            </div>
+          </article>
+
+          <article class="unidad" tabindex="0" data-unidad aria-labelledby="u2">
+            <div class="unidad-foto"><img-r src="stock/construccion/construccion-steel-framing-nave" alt="" sizes="(min-width:1024px) 60vw, 100vw"></img-r></div>
+            <span class="unidad-num num">02</span>
+            <span class="unidad-vertical" aria-hidden="true">Construcción</span>
+            <div class="unidad-cuerpo">
+              <h3 id="u2" class="display display-m">Construcción y mantenimiento</h3>
+              <p class="mt-3 text-cal/85 max-w-md">Proyectos residenciales, comerciales y de obra pública: construcción, puesta en marcha y mantenimiento.</p>
+              <ul class="lista mt-5 grid sm:grid-cols-2 gap-x-6">
+                <li>Obras y refacciones</li><li>Steel framing</li>
+                <li>Mantenimiento preventivo</li><li>Herrería y soldadura MIG y TIG</li>
+                <li>DeltaT Express: urgencias</li><li>Seguridad y monitoreo CCTV</li>
+              </ul>
+              <a href="#contacto" data-unidad-form="Construcción y mantenimiento" class="mt-6 inline-flex items-center gap-2 font-semibold link-subrayado">Consultar una obra <svg class="flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            </div>
+          </article>
+
+          <article class="unidad" tabindex="0" data-unidad aria-labelledby="u3">
+            <div class="unidad-foto"><img-r src="stock/maquinaria/maquinaria-excavadora-horizonte" alt="" sizes="(min-width:1024px) 60vw, 100vw"></img-r><video muted loop playsinline preload="none" aria-hidden="true" class="absolute inset-0" data-src="/video/stock/maquinaria-excavadora-cielo-720.mp4"></video></div>
+            <span class="unidad-num num">03</span>
+            <span class="unidad-vertical" aria-hidden="true">Maquinaria vial</span>
+            <div class="unidad-cuerpo">
+              <h3 id="u3" class="display display-m">Maquinaria vial</h3>
+              <p class="mt-3 text-cal/85 max-w-md">Alquiler de equipos y soluciones viales integrales, desde el saneamiento hasta el movimiento de suelo.</p>
+              <ul class="lista mt-5 grid sm:grid-cols-2 gap-x-6">
+                <li>Excavadoras y retroexcavadoras</li><li>Motoniveladoras</li>
+                <li>Compactadoras</li><li>Movimiento de suelo y saneamiento</li>
+              </ul>
+              <a href="#contacto" data-unidad-form="Maquinaria vial" class="mt-6 inline-flex items-center gap-2 font-semibold link-subrayado">Consultar equipos <svg class="flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            </div>
+          </article>
+
+          <article class="unidad" tabindex="0" data-unidad aria-labelledby="u4">
+            <div class="unidad-foto"><img-r src="stock/naval-fluvial/naval-draga-grua-barcaza" alt="" sizes="(min-width:1024px) 60vw, 100vw"></img-r><video muted loop playsinline preload="none" aria-hidden="true" class="absolute inset-0" data-src="/video/stock/fluvial-draga-rio-720.mp4"></video></div>
+            <span class="unidad-num num">04</span>
+            <span class="unidad-vertical" aria-hidden="true">Naval y fluvial</span>
+            <div class="unidad-cuerpo">
+              <h3 id="u4" class="display display-m">Naval y fluvial</h3>
+              <p class="mt-3 text-cal/85 max-w-md">Reparación de embarcaciones a bordo y en puerto, y obras y servicios sobre el río.</p>
+              <ul class="lista mt-5 grid sm:grid-cols-2 gap-x-6">
+                <li>Cascos y estructuras</li><li>Motores, propulsión y sistemas eléctricos</li>
+                <li>Asesoría en procesos de astillero</li><li>Transporte de maquinaria por agua</li>
+                <li>Refulado y extracción de barro</li><li>Muelles, atracaderos y estacadas</li>
+              </ul>
+              <a href="#contacto" data-unidad-form="Naval y fluvial" class="mt-6 inline-flex items-center gap-2 font-semibold link-subrayado">Consultar un servicio <svg class="flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            </div>
+          </article>
+
+          <article class="unidad" tabindex="0" data-unidad aria-labelledby="u5">
+            <div class="unidad-foto"><img-r src="stock/logistica/logistica-camion-ruta-atardecer" alt="" sizes="(min-width:1024px) 60vw, 100vw"></img-r><video muted loop playsinline preload="none" aria-hidden="true" class="absolute inset-0" data-src="/video/stock/logistica-camion-ruta-aereo-720.mp4"></video></div>
+            <span class="unidad-num num">05</span>
+            <span class="unidad-vertical" aria-hidden="true">Logística</span>
+            <div class="unidad-cuerpo">
+              <span class="tag-nuevo">Nuevo</span>
+              <h3 id="u5" class="display display-m mt-3">Logística y transporte</h3>
+              <p class="mt-3 text-cal/85 max-w-md">Transporte de materiales y traslado de maquinaria y equipos en camión. <span class="confirmar">tipos de camión, capacidades y zonas</span></p>
+              <a href="#contacto" data-unidad-form="Logística y transporte" class="mt-6 inline-flex items-center gap-2 font-semibold link-subrayado">Consultar un traslado <svg class="flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            </div>
+          </article>
+
+          <article class="unidad" tabindex="0" data-unidad aria-labelledby="u6">
+            <div class="unidad-foto"><img-r src="stock/energia/energia-equipo-perforacion-atardecer" alt="" sizes="(min-width:1024px) 60vw, 100vw"></img-r><video muted loop playsinline preload="none" aria-hidden="true" class="absolute inset-0" data-src="/video/stock/energia-perforacion-aerea-720.mp4"></video></div>
+            <span class="unidad-num num">06</span>
+            <span class="unidad-vertical" aria-hidden="true">Energía</span>
+            <div class="unidad-cuerpo">
+              <span class="tag-nuevo">Nuevo</span>
+              <h3 id="u6" class="display display-m mt-3">Energía e industria</h3>
+              <p class="mt-3 text-cal/85 max-w-md">Servicios para el sector energético e industrial, con presencia en Vaca Muerta (Neuquén) y Sierra Grande (Río Negro). <span class="confirmar">servicios concretos y si son trabajos realizados o en desarrollo</span></p>
+              <a href="#contacto" data-unidad-form="Energía e industria" class="mt-6 inline-flex items-center gap-2 font-semibold link-subrayado">Consultar alcance <svg class="flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Figures: hidden until the client loads confirmed data -->
+    <section class="seccion border-t border-linea" aria-label="Cifras" data-cifras hidden>
+      <div class="wrap grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Each figure: <div><p class="display display-l" data-contador="0">0</p><p class="meta text-polvo">Etiqueta</p></div> -->
+      </div>
+    </section>
+
+    <!-- ============================================================ Why DeltaT -->
+    <section id="empresa" class="seccion claro" aria-labelledby="porque-titulo">
+      <div class="wrap grid lg:grid-cols-[1fr_1.35fr] gap-14 lg:gap-24">
+        <div class="lg:sticky lg:top-32 self-start">
+          <h2 id="porque-titulo" class="display display-l" data-lineas>Un solo proveedor para la tierra, el agua y la obra</h2>
+          <p class="bajada mt-6 text-polvo-osc">DeltaT nació en la construcción y la venta mayorista de materiales. Hoy suma maquinaria, servicios navales y fluviales y nuevas áreas de logística y energía, con un mismo equipo y una misma forma de trabajar.</p>
+          <a href="#contacto" class="btn btn-linea mt-8" data-magnetic>Hablar con el equipo</a>
+        </div>
+
+        <ul class="grid sm:grid-cols-2 gap-px bg-[rgb(20_19_18/0.14)] border border-[rgb(20_19_18/0.14)]">
+          <li class="bg-hormigon p-7 lg:p-9" data-dif>
+            <svg class="icono-linea w-14 h-14 mb-8" viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="30" width="20" height="20"/><rect x="30" y="30" width="20" height="20"/><rect x="18" y="8" width="20" height="20" class="acento"/></svg>
+            <h3 class="titulo-s">Un solo proveedor</h3>
+            <p class="mt-3 text-polvo-osc">Materiales, obra, equipos y servicios navales con una única coordinación. Menos intermediarios y menos llamados.</p>
+          </li>
+          <li class="bg-hormigon p-7 lg:p-9" data-dif>
+            <svg class="icono-linea w-14 h-14 mb-8" viewBox="0 0 56 56" aria-hidden="true"><path d="M8 40a20 20 0 0 1 40 0"/><line x1="4" y1="40" x2="52" y2="40"/><line x1="28" y1="20" x2="28" y2="12" class="acento"/><polyline points="18 50 38 50"/></svg>
+            <h3 class="titulo-s">Capacidad para ejecutar</h3>
+            <p class="mt-3 text-polvo-osc">Personal capacitado para cada etapa: construcción, ejecución, puesta en marcha y mantenimiento.</p>
+          </li>
+          <li class="bg-hormigon p-7 lg:p-9" data-dif>
+            <svg class="icono-linea w-14 h-14 mb-8" viewBox="0 0 56 56" aria-hidden="true"><path d="M4 38c6 0 6-4 12-4s6 4 12 4 6-4 12-4 6 4 12 4" class="acento"/><path d="M4 48c6 0 6-4 12-4s6 4 12 4 6-4 12-4 6 4 12 4"/><polyline points="10 26 28 8 46 26"/></svg>
+            <h3 class="titulo-s">En tierra y en el agua</h3>
+            <p class="mt-3 text-polvo-osc">Logística terrestre y fluvial para llegar a obras en el Delta y en tierra firme.</p>
+          </li>
+          <li class="bg-hormigon p-7 lg:p-9" data-dif>
+            <svg class="icono-linea w-14 h-14 mb-8" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="30" r="20"/><polyline points="28 18 28 30 36 36" class="acento"/><line x1="22" y1="6" x2="34" y2="6"/></svg>
+            <h3 class="titulo-s">Respuesta rápida</h3>
+            <p class="mt-3 text-polvo-osc">DeltaT Express atiende emergencias de mantenimiento en instalaciones y edificios.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================ New areas -->
+    <section id="nuevas" aria-labelledby="nuevas-titulo" class="bg-carbon">
+      <h2 id="nuevas-titulo" class="sr-only">Nuevas áreas</h2>
+      <div class="grid lg:grid-cols-2 gap-[6px]">
+        <article class="nueva-area">
+          <div class="fondo" data-parallax><img-r src="stock/logistica/logistica-camion-estepa" alt="" sizes="(min-width:1024px) 50vw, 100vw"></img-r></div>
+          <div class="contenido p-[var(--pad)] pb-12 max-w-xl">
+            <span class="tag-nuevo">Nuevo</span>
+            <h3 class="display display-l mt-5">Logística y transporte</h3>
+            <p class="mt-4 text-cal/85">Traslado de materiales, maquinaria y equipos en camión, coordinado con nuestras entregas en obra. <span class="confirmar">tipos de camión, capacidades y zonas</span></p>
+            <a href="#contacto" data-unidad-form="Logística y transporte" class="btn btn-linea mt-7" data-magnetic>Consultar disponibilidad</a>
+          </div>
+        </article>
+        <article class="nueva-area">
+          <div class="fondo" data-parallax><img-r src="stock/energia/energia-estepa-patagonica" alt="" sizes="(min-width:1024px) 50vw, 100vw"></img-r></div>
+          <div class="contenido p-[var(--pad)] pb-12 max-w-xl">
+            <span class="tag-nuevo">Nuevo</span>
+            <h3 class="display display-l mt-5">Energía e industria</h3>
+            <p class="mt-4 text-cal/85">Presencia en Vaca Muerta (Neuquén) y Sierra Grande (Río Negro) para el sector energético e industrial. <span class="confirmar">servicios, localidades y habilitaciones</span></p>
+            <a href="#contacto" data-unidad-form="Energía e industria" class="btn btn-linea mt-7" data-magnetic>Consultar alcance</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================ DeltaT Express -->
+    <section id="express" class="express" aria-labelledby="express-titulo">
+      <svg class="triangulos" viewBox="0 0 100 100" aria-hidden="true">
+        <polygon points="50,6 96,94 4,94" fill="none" stroke="#fff" stroke-width="0.4"/>
+        <polygon points="50,22 84,86 16,86" fill="none" stroke="#fff" stroke-width="0.4"/>
+        <polygon points="50,38 72,78 28,78" fill="none" stroke="#fff" stroke-width="0.4"/>
+      </svg>
+      <div class="wrap relative py-16 lg:py-24 grid lg:grid-cols-[1.4fr_1fr] gap-10 items-end">
+        <div>
+          <p class="titulo-s">DeltaT Express</p>
+          <h2 id="express-titulo" class="display display-l mt-3 max-w-[16ch]" data-lineas>Una urgencia de mantenimiento no espera</h2>
+          <p class="mt-6 max-w-xl text-white/90">Respuesta rápida para tu edificio o instalación: electricidad, plomería, filtraciones, control de plagas, albañilería, pintura y mantenimiento general.</p>
+        </div>
+        <div class="lg:justify-self-end grid gap-4 justify-items-start">
+          <a href="https://wa.me/5491135251256?text=Hola%2C%20necesito%20una%20urgencia%20de%20DeltaT%20Express" target="_blank" rel="noopener" class="btn btn-oscuro" data-magnetic data-evento="whatsapp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
+            Escribir por WhatsApp
+          </a>
+          <p class="meta text-white/85">Horario de urgencias: <span class="confirmar">horario real de DeltaT Express</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Projects -->
+    <section id="proyectos" class="seccion" aria-labelledby="proyectos-titulo">
+      <div class="wrap">
+        <div class="grid lg:grid-cols-[1.3fr_1fr] gap-8 items-end mb-10">
+          <div>
+            <h2 id="proyectos-titulo" class="display display-l" data-lineas>Obras que hicimos</h2>
+            <p class="bajada mt-5 text-polvo">Fotos de obra propias. Incluye trabajos ferroviarios: pasarelas, refugios y restauración de maquinaria de vía. <span class="confirmar">si se destaca el rubro ferroviario</span></p>
+          </div>
+          <div class="flex flex-wrap gap-2 lg:justify-self-end" role="group" aria-label="Filtrar proyectos" data-filtros>
+            <button class="filtro" aria-pressed="true" data-filtro="todos">Todos<span class="cuenta">5</span></button>
+            <button class="filtro" aria-pressed="false" data-filtro="ferroviario">Ferroviario<span class="cuenta">4</span></button>
+            <button class="filtro" aria-pressed="false" data-filtro="construccion">Construcción<span class="cuenta">2</span></button>
+            <button class="filtro" aria-pressed="false" data-filtro="naval">Naval y fluvial<span class="cuenta">1</span></button>
+          </div>
+        </div>
+
+        <ul class="proyectos-grilla" data-proyectos>
+          <li class="proyecto ancho" data-tags="ferroviario">
+            <button class="proyecto-btn h-full flex flex-col" data-proyecto="restauracion-bateadora-plasser-theurer">
+              <div class="proyecto-foto revela flex-1"><img-r src="proyectos/restauracion-bateadora-plasser-theurer/restauracion-bateadora-plasser-theurer-01" alt="Bateadora Plasser &amp; Theurer restaurada, pintada de amarillo, en el taller" sizes="(min-width:1100px) 66vw, 100vw"></img-r><span class="ver">Ver 9 fotos</span></div>
+              <div class="pt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                <h3 class="titulo-s">Restauración de bateadora Plasser &amp; Theurer</h3>
+                <p class="meta text-polvo">Ferroviario</p>
+              </div>
+            </button>
+          </li>
+          <li class="proyecto" data-tags="naval">
+            <button class="proyecto-btn" data-proyecto="reparacion-barco-arenero">
+              <div class="proyecto-foto revela"><img-r src="proyectos/reparacion-barco-arenero/reparacion-barco-arenero-casco-recorte" alt="Casco de un barco arenero en reparación, con chapas nuevas soldadas" sizes="(min-width:1100px) 33vw, (min-width:768px) 50vw, 100vw"></img-r><span class="ver">Ver 6 fotos</span></div>
+              <div class="pt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                <h3 class="titulo-s">Reparación de barco arenero</h3>
+                <p class="meta text-polvo">Naval</p>
+              </div>
+            </button>
+          </li>
+          <li class="proyecto" data-tags="ferroviario construccion">
+            <button class="proyecto-btn" data-proyecto="construccion-pasarelas-viaducto-once">
+              <div class="proyecto-foto revela"><img-r src="proyectos/construccion-pasarelas-viaducto-once/construccion-pasarelas-viaducto-once-03" alt="Pasarelas metálicas de protección sobre el viaducto de la estación Once" sizes="(min-width:1100px) 33vw, (min-width:768px) 50vw, 100vw"></img-r><span class="ver">Ver 5 fotos</span></div>
+              <div class="pt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                <h3 class="titulo-s">Pasarelas en viaducto de estación Once</h3>
+                <p class="meta text-polvo">Ferroviario, construcción</p>
+              </div>
+            </button>
+          </li>
+          <li class="proyecto" data-tags="ferroviario construccion">
+            <button class="proyecto-btn" data-proyecto="refugio-estacion-marcos-paz">
+              <div class="proyecto-foto revela"><img-r src="proyectos/refugio-estacion-marcos-paz/refugio-estacion-marcos-paz-01" alt="Estructura metálica del refugio en el andén de la estación de Marcos Paz" sizes="(min-width:1100px) 33vw, (min-width:768px) 50vw, 100vw"></img-r><span class="ver">Ver 5 fotos</span></div>
+              <div class="pt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                <h3 class="titulo-s">Refugio en estación apeadero, Marcos Paz</h3>
+                <p class="meta text-polvo">Ferroviario, construcción</p>
+              </div>
+            </button>
+          </li>
+          <li class="proyecto" data-tags="ferroviario">
+            <button class="proyecto-btn" data-proyecto="restauracion-perfiladora-plasser-theurer">
+              <div class="proyecto-foto revela"><img-r src="proyectos/restauracion-perfiladora-plasser-theurer/restauracion-perfiladora-plasser-theurer-01" alt="Perfiladora Plasser &amp; Theurer restaurada, vista lateral" sizes="(min-width:1100px) 33vw, (min-width:768px) 50vw, 100vw"></img-r><span class="ver">Ver 4 fotos</span></div>
+              <div class="pt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                <h3 class="titulo-s">Restauración de perfiladora Plasser &amp; Theurer</h3>
+                <p class="meta text-polvo">Ferroviario</p>
+              </div>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================ Clients (hidden automatically if no logos) -->
+    <section id="clientes" class="claro py-16 lg:py-24" aria-labelledby="clientes-titulo" data-clientes>
+      <div class="wrap mb-10 grid lg:grid-cols-[1fr_auto] gap-4 items-end">
+        <h2 id="clientes-titulo" class="display display-m">Empresas que trabajan con nosotros</h2>
+        <p class="meta text-polvo-osc"><span class="confirmar">autorización de cada cliente para mostrar su logo</span></p>
+      </div>
+      <div class="overflow-hidden" data-logos>
+        <div class="logos-pista" data-logos-pista>
+          <img class="logo-cliente" src="/img/clientes-logos/ph-ingenieria.png" alt="PH Ingeniería" loading="lazy">
+          <img class="logo-cliente" src="/img/clientes-logos/ypf.png" alt="YPF" loading="lazy">
+          <img class="logo-cliente" src="/img/clientes-logos/grupo-riccitelli-rsa.png" alt="Grupo Riccitelli" loading="lazy">
+          <img class="logo-cliente" src="/img/clientes-logos/valsur.png" alt="Valsur" loading="lazy">
+          <img class="logo-cliente" src="/img/clientes-logos/c-y-e.png" alt="C&amp;E" loading="lazy">
+          <img class="logo-cliente" src="/img/clientes-logos/laboratorios-ddm.jpg" alt="Laboratorios DDM" loading="lazy">
+          <img class="logo-cliente" src="/img/clientes-logos/arenera-arroyo-sa.png" alt="Arenera Arroyo S.A." loading="lazy">
+          <img class="logo-cliente" src="/img/clientes-logos/redfox.png" alt="RedFox" loading="lazy">
+          <img class="logo-cliente" src="/img/clientes-logos/federal-mogul-motorparts.png" alt="Federal-Mogul Motorparts" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Final CTA + form -->
+    <section id="contacto" class="seccion" aria-labelledby="contacto-titulo">
+      <div class="wrap grid lg:grid-cols-[1fr_1.1fr] gap-14 lg:gap-24">
+        <div>
+          <h2 id="contacto-titulo" class="display display-l" data-lineas>Contanos qué necesitás</h2>
+          <p class="bajada mt-6 text-polvo">Te respondemos con precios, plazos o una visita a obra. De lunes a viernes, de 8 a 17 hs.</p>
+          <dl class="mt-10 grid gap-6 max-w-md">
+            <div class="border-t border-linea pt-4">
+              <dt class="meta text-polvo">WhatsApp</dt>
+              <dd class="titulo-s mt-1"><a class="link-subrayado" href="https://wa.me/5491135251256" target="_blank" rel="noopener" data-evento="whatsapp">+54 9 11 3525-1256</a> <span class="confirmar text-base">número</span></dd>
+            </div>
+            <div class="border-t border-linea pt-4">
+              <dt class="meta text-polvo">Email</dt>
+              <dd class="titulo-s mt-1 break-all"><a class="link-subrayado" href="mailto:dtconstrucciones.adm@gmail.com">dtconstrucciones.adm@gmail.com</a></dd>
+            </div>
+            <div class="border-t border-linea pt-4">
+              <dt class="meta text-polvo">Base</dt>
+              <dd class="titulo-s mt-1">Tigre, Buenos Aires <span class="confirmar text-base">dirección</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="esquinas p-6 sm:p-10 bg-grafito-2" novalidate data-form>
+          <span class="esq-b" aria-hidden="true"></span>
+          <div class="grid sm:grid-cols-2 gap-7">
+            <div class="campo"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" autocomplete="name" required></div>
+            <div class="campo"><label for="f-empresa">Empresa <span class="text-polvo">(opcional)</span></label><input id="f-empresa" name="empresa" autocomplete="organization"></div>
+            <div class="campo"><label for="f-contacto">Teléfono o email</label><input id="f-contacto" name="contacto" autocomplete="email" required></div>
+            <div class="campo"><label for="f-unidad">¿Qué necesitás?</label>
+              <select id="f-unidad" name="unidad" data-form-unidad>
+                <option>Materiales</option>
+                <option>Construcción y mantenimiento</option>
+                <option>DeltaT Express (urgencia)</option>
+                <option>Maquinaria vial</option>
+                <option>Naval y fluvial</option>
+                <option>Logística y transporte</option>
+                <option>Energía e industria</option>
+                <option>Otra consulta</option>
+              </select>
+            </div>
+            <div class="campo sm:col-span-2"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" name="mensaje" rows="3" placeholder="Materiales y cantidades, ubicación de la obra, fechas…"></textarea></div>
+            <div class="honeypot" aria-hidden="true"><label for="f-web">No completar</label><input id="f-web" name="web" tabindex="-1" autocomplete="off"></div>
+          </div>
+          <div class="mt-9 flex flex-wrap items-center gap-5">
+            <button type="submit" class="btn" data-magnetic>Pedir cotización</button>
+            <p class="meta text-polvo" role="status" aria-live="polite" data-form-estado></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================ Footer -->
+  <footer class="border-t border-linea pt-16 lg:pt-24 pb-28 lg:pb-10 overflow-hidden">
+    <div class="wrap">
+      <div class="grid lg:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10">
+        <div>
+          <img src="/brand/svg/deltat-isotipo-oscuro.svg" alt="DeltaT" width="96" height="89">
+          <p class="mt-6 text-polvo max-w-xs">Materiales, construcción, maquinaria y servicios navales y fluviales desde Tigre, Buenos Aires.</p>
+        </div>
+        <nav aria-label="Unidades">
+          <p class="meta text-polvo mb-4">Unidades</p>
+          <ul class="grid gap-2">
+            <li><a class="link-subrayado" href="#unidades" data-ir-unidad="0">Materiales</a></li>
+            <li><a class="link-subrayado" href="#unidades" data-ir-unidad="1">Construcción y mantenimiento</a></li>
+            <li><a class="link-subrayado" href="#unidades" data-ir-unidad="2">Maquinaria vial</a></li>
+            <li><a class="link-subrayado" href="#unidades" data-ir-unidad="3">Naval y fluvial</a></li>
+            <li><a class="link-subrayado" href="#unidades" data-ir-unidad="4">Logística</a></li>
+            <li><a class="link-subrayado" href="#unidades" data-ir-unidad="5">Energía e industria</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p class="meta text-polvo mb-4">Contacto</p>
+          <ul class="grid gap-2">
+            <li><a class="link-subrayado" href="https://wa.me/5491135251256" target="_blank" rel="noopener" data-evento="whatsapp">WhatsApp</a></li>
+            <li><a class="link-subrayado break-all" href="mailto:dtconstrucciones.adm@gmail.com">dtconstrucciones.adm@gmail.com</a></li>
+            <li>Lunes a viernes, 8 a 17 hs</li>
+            <li>Tigre, Buenos Aires</li>
+          </ul>
+        </div>
+        <div>
+          <p class="meta text-polvo mb-4">Empresa</p>
+          <ul class="grid gap-2">
+            <li><a class="link-subrayado" href="#proyectos">Proyectos</a></li>
+            <li><a class="link-subrayado" href="#empresa">Por qué DeltaT</a></li>
+            <li><a class="link-subrayado" href="https://www.instagram.com/deltatconstrucciones/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a class="link-subrayado" href="/guia/">Guía visual del sitio</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="display mt-16 lg:mt-24 leading-[0.8] text-[clamp(5rem,23vw,22rem)] text-grafito select-none" aria-hidden="true" data-footer-marca>DeltaT</p>
+
+      <div class="mt-6 pt-6 border-t border-linea flex flex-wrap justify-between gap-4 meta text-polvo">
+        <p>© 2026 DeltaT. Demo de diseño: los datos marcados para confirmar se completan desde el panel.</p>
+        <p>Fotos y videos de ambientación: <a class="link-subrayado" href="https://github.com/santyteliz/DELTATDEMO/blob/main/assets/img/creditos.md" target="_blank" rel="noopener">Unsplash y Pexels</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating actions on mobile -->
+  <div class="acciones-movil lg:hidden" data-acciones-movil>
+    <a href="https://wa.me/5491135251256" target="_blank" rel="noopener" class="wa-flotante" aria-label="Escribir por WhatsApp" data-evento="whatsapp">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
+    </a>
+    <a href="#contacto" class="btn flex-1 justify-center">Cotizar</a>
+  </div>
+
+  <!-- Project lightbox -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-titulo" data-lightbox hidden>
+    <div class="wrap w-full flex items-start justify-between gap-6 py-5">
+      <div>
+        <h2 id="lb-titulo" class="titulo-s" data-lb-titulo></h2>
+        <p class="meta text-polvo mt-1" data-lb-meta></p>
+      </div>
+      <button class="lb-btn" aria-label="Cerrar" data-lb-cerrar><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    </div>
+    <div class="lightbox-escena">
+      <button class="lb-btn absolute left-[var(--pad)] top-1/2 -translate-y-1/2" aria-label="Foto anterior" data-lb-prev><svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M18 6H2M7 1L2 6l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      <img alt="" data-lb-img>
+      <button class="lb-btn absolute right-[var(--pad)] top-1/2 -translate-y-1/2" aria-label="Foto siguiente" data-lb-next><svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    </div>
+    <div class="wrap w-full py-5 grid lg:grid-cols-[1fr_auto] gap-5 items-center">
+      <p class="text-cal/85 max-w-2xl" data-lb-desc></p>
+      <div class="lb-miniaturas flex gap-2 overflow-x-auto" data-lb-miniaturas></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,9 +1,5 @@
 # Heavy source files kept only on the local machine
-_raw/
-assets/img/stock/_master/
-assets/video/stock/_master/
-assets/img/descartadas/
-assets/img/cliente-otras/hero-animado-unidades-sitio-actual.gif
+_source/
 
 # Build and dependencies
 node_modules/
