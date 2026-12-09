@@ -105,57 +105,54 @@ document.addEventListener('click', (e) => {
 });
 
 /* ------------------------------------------------------------------
-   Hero: the image opens from the delta of the logo
+   Hero intro: transforms and opacity only, so it never stutters
    ------------------------------------------------------------------ */
-const heroMedia = $('[data-hero-media]');
+const heroCapa = $('[data-hero-capa]');
+const heroPoster = $('[data-hero-poster]');
 const heroTitulo = $('[data-hero-titulo]');
 
-// Split the headline into words so each one rises from its own mask.
-heroTitulo.innerHTML = heroTitulo.textContent.trim().split(/\s+/)
-  .map((w) => `<span class="palabra"><span>${w}</span></span>`).join(' ');
-const palabras = $$('.palabra > span', heroTitulo);
-heroTitulo.style.visibility = 'visible';
+// Wraps each word in a mask so it can rise from below its own baseline.
+function dividirPalabras(el) {
+  el.innerHTML = el.textContent.trim().split(/\s+/)
+    .map((w) => `<span class="palabra"><span>${w}</span></span>`).join(' ');
+  return $$('.palabra > span', el);
+}
+const palabras = dividirPalabras(heroTitulo);
 
+const cuandoLibre = (fn) => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 1500 }) : setTimeout(fn, 300));
+
+// The video loads only after the intro, then fades in over the poster.
 function cargarVideoHero() {
   const v = $('[data-hero-video]');
   if (!v || reduce || saveData) return;
   v.src = desktop.matches ? v.dataset.src : v.dataset.src.replace('-1080', '-540');
-  v.addEventListener('canplay', () => { v.play().catch(() => {}); gsap.fromTo(v, { opacity: 0 }, { opacity: 1, duration: 1 }); }, { once: true });
-  v.load();
+  v.addEventListener('playing', () => gsap.to(v, { opacity: 1, duration: 1.4, ease: 'power2.inOut' }), { once: true });
+  v.play().catch(() => {});
 }
 
-function intro() {
-  const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-  const pre = $('.preloader');
-  const primeraVez = !root.classList.contains('ya-visto');
+async function intro() {
+  // Start only when the font and the first frame are ready (at most 1.2 s),
+  // so nothing jumps or decodes in the middle of the animation.
+  await Promise.race([
+    Promise.all([document.fonts.ready, heroPoster.decode().catch(() => {})]),
+    new Promise((r) => setTimeout(r, 1200)),
+  ]);
+  gsap.set(palabras, { yPercent: 115 });
+  gsap.set([heroTitulo, '[data-hero-resto]', header], { visibility: 'visible' });
 
-  if (primeraVez && pre) {
-    tl.fromTo('.pre-logo', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5 })
-      .to('.preloader .barra span', { scaleX: 1, duration: 0.7, ease: 'power2.inOut' }, '-=0.1')
-      .to(pre, { opacity: 0, duration: 0.35 })
-      .set(pre, { display: 'none' });
-    sessionStorage.setItem('dt-visto', '1');
-  } else if (pre) {
-    pre.style.display = 'none';
-  }
-
-  tl.fromTo(heroMedia,
-      { clipPath: 'polygon(50% 26%, 50% 26%, 80% 82%, 20% 82%)' },
-      { clipPath: 'polygon(50% -60%, 50% -60%, 190% 100%, -90% 100%)', duration: 1.5, ease: 'expo.inOut' })
-    .set(heroMedia, { clipPath: 'none' })
-    .fromTo(palabras, { yPercent: 110 }, { yPercent: 0, duration: 1, stagger: 0.045 }, '-=0.9')
-    .from('[data-hero-resto]', { opacity: 0, y: 24, duration: 0.8, stagger: 0.1 }, '-=0.6')
-    .from(header, { yPercent: -100, duration: 0.8, clearProps: 'transform' }, '<')
-    .add(cargarVideoHero);
+  gsap.timeline({ defaults: { ease: 'expo.out' }, onComplete: () => cuandoLibre(cargarVideoHero) })
+    .fromTo(heroCapa, { opacity: 0, scale: 1.12 }, { opacity: 1, scale: 1, duration: 2.2, ease: 'power3.out', force3D: true })
+    .to(palabras, { yPercent: 0, duration: 1.3, stagger: 0.05, force3D: true }, 0.25)
+    .fromTo('[data-hero-resto]', { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 1.2, stagger: 0.12 }, 0.75)
+    .fromTo(header, { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 1, clearProps: 'transform,opacity' }, 0.9);
 }
 
 if (reduce) {
-  $('.preloader')?.remove();
-  heroMedia.style.clipPath = 'none';
+  gsap.set([heroTitulo, '[data-hero-resto]', header], { visibility: 'visible' });
 } else {
   intro();
   // Slow drift of the hero image while it leaves the screen.
-  gsap.to(heroMedia, { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  gsap.to(heroCapa, { yPercent: 14, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 }
 
 /* ------------------------------------------------------------------
@@ -225,21 +222,48 @@ $$('[data-ir-unidad]').forEach((a) => a.addEventListener('click', () => {
 }));
 
 /* ------------------------------------------------------------------
-   Parallax backgrounds and project reveals
+   Scroll reveals: soft, once, and only for what enters the screen
    ------------------------------------------------------------------ */
 if (!reduce) {
+  // Section titles: words rise from their masks.
+  $$('[data-lineas]').forEach((h) => {
+    const w = dividirPalabras(h);
+    gsap.fromTo(w, { yPercent: 115 }, {
+      yPercent: 0, duration: 1.2, ease: 'expo.out', stagger: 0.045, force3D: true,
+      scrollTrigger: { trigger: h, start: 'top 88%', once: true },
+    });
+  });
+
+  // Text blocks, cards and the form: fade and rise, staggered when they arrive together.
+  ScrollTrigger.batch('[data-reveal]', {
+    start: 'top 90%',
+    once: true,
+    onEnter: (els) => gsap.fromTo(els, { opacity: 0, y: 44 }, { opacity: 1, y: 0, duration: 1.2, ease: 'expo.out', stagger: 0.1, overwrite: true, clearProps: 'transform' }),
+  });
+
+  // Footer columns one after another.
+  gsap.fromTo('[data-reveal-grupo] > *', { opacity: 0, y: 30 }, {
+    opacity: 1, y: 0, duration: 1, ease: 'expo.out', stagger: 0.08,
+    scrollTrigger: { trigger: '[data-reveal-grupo]', start: 'top 92%', once: true },
+  });
+
+  // Project photos: the curtain lifts (CSS), one after another.
+  ScrollTrigger.batch('.revela', {
+    start: 'top 90%',
+    once: true,
+    onEnter: (els) => els.forEach((el, i) => setTimeout(() => el.classList.add('is-visible'), i * 140)),
+  });
+
+  // Depth: backgrounds move slower than the page.
   $$('[data-parallax]').forEach((el) => {
     gsap.fromTo(el, { yPercent: -8 }, { yPercent: 8, ease: 'none', scrollTrigger: { trigger: el.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } });
   });
-  ScrollTrigger.batch('.revela', {
-    start: 'top 88%',
-    once: true,
-    onEnter: (els) => els.forEach((el, i) => setTimeout(() => el.classList.add('is-visible'), i * 120)),
-  });
-  $$('.revela').forEach((el) => { el.style.transition = 'clip-path 1.3s cubic-bezier(0.77, 0, 0.175, 1)'; });
+  gsap.fromTo('.express .triangulos', { rotate: -12 }, { rotate: 12, ease: 'none', scrollTrigger: { trigger: '.express', start: 'top bottom', end: 'bottom top', scrub: true } });
 
   // The big wordmark in the footer rises as the page ends.
   gsap.from('[data-footer-marca]', { yPercent: 40, ease: 'none', scrollTrigger: { trigger: 'footer', start: 'top bottom', end: 'bottom bottom', scrub: true } });
+} else {
+  $$('.revela').forEach((el) => el.classList.add('is-visible'));
 }
 
 /* ------------------------------------------------------------------

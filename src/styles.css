@@ -308,11 +308,8 @@
      Hero
      ---------------------------------------------------------------- */
   .hero { position: relative; min-height: 100svh; overflow: hidden; background: var(--color-carbon); }
-  .hero-media {
-    position: absolute; inset: 0;
-    clip-path: polygon(50% 26%, 50% 26%, 80% 82%, 20% 82%);
-  }
-  .no-intro .hero-media { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+  .hero-media { position: absolute; inset: 0; overflow: hidden; }
+  .hero-media > .capa { position: absolute; inset: -4% 0; will-change: transform; }
   .hero-media video, .hero-media img { width: 100%; height: 100%; object-fit: cover; }
   .hero-media::after {
     content: ''; position: absolute; inset: 0;
@@ -320,8 +317,8 @@
       linear-gradient(180deg, rgb(20 19 18 / 0.55) 0%, rgb(20 19 18 / 0.08) 30%, rgb(20 19 18 / 0.2) 55%, rgb(20 19 18 / 0.92) 100%),
       linear-gradient(90deg, rgb(20 19 18 / 0.6) 0%, transparent 60%);
   }
-  .hero-titulo .palabra { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.04em; margin-bottom: -0.04em; }
-  .hero-titulo .palabra > span { display: inline-block; }
+  .palabra { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+  .palabra > span { display: inline-block; will-change: transform; }
 
   .scroll-indicador { position: relative; width: 1px; height: 56px; background: rgb(246 245 242 / 0.25); overflow: hidden; }
   .scroll-indicador::after {
@@ -463,7 +460,7 @@
     .proyecto.ancho .proyecto-foto img { position: absolute; inset: 0; }
   }
   .proyecto-foto img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease-firme); }
-  .proyecto-btn:hover .proyecto-foto img, .proyecto-btn:focus-visible .proyecto-foto img { transform: scale(1.06); }
+  .proyecto-btn:hover .proyecto-foto.is-visible img, .proyecto-btn:focus-visible .proyecto-foto.is-visible img, .no-motion .proyecto-btn:hover .proyecto-foto img { transform: scale(1.06); }
   .proyecto-foto .ver {
     position: absolute; right: 1rem; bottom: 1rem;
     display: inline-flex; align-items: center; gap: 0.5rem;
@@ -531,17 +528,27 @@
   /* ----------------------------------------------------------------
      Preloader and cursor
      ---------------------------------------------------------------- */
-  .preloader { position: fixed; inset: 0; z-index: 100; background: var(--color-carbon); display: grid; place-items: center; }
-  .preloader .barra { width: 120px; height: 1px; background: var(--color-linea); overflow: hidden; margin-top: 1.5rem; }
-  .preloader .barra span { display: block; width: 100%; height: 100%; background: var(--color-delta); transform: scaleX(0); transform-origin: left; }
 
   .cursor { position: fixed; top: 0; left: 0; z-index: 90; pointer-events: none; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--color-delta); mix-blend-mode: normal; transition: width 0.35s var(--ease-firme), height 0.35s var(--ease-firme), margin 0.35s var(--ease-firme), background-color 0.35s; }
   .cursor.is-hover { width: 56px; height: 56px; margin: -28px 0 0 -28px; background: rgb(238 53 55 / 0.18); box-shadow: inset 0 0 0 1px var(--color-delta); }
   @media (hover: none), (pointer: coarse) { .cursor { display: none; } }
 
-  /* Image reveal with the delta mask */
-  .revela { clip-path: polygon(50% 100%, 50% 100%, 100% 100%, 0 100%); }
-  .revela.is-visible, .no-motion .revela { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+  /* Image reveal: a carbon curtain lifts while the photo settles.
+     The image itself is never clipped, so lazy loading always starts. */
+  .revela { position: relative; }
+  .revela::after {
+    content: ''; position: absolute; inset: 0; z-index: 2;
+    background: var(--color-carbon);
+    transform-origin: 50% 0;
+    transition: transform 1.25s cubic-bezier(0.77, 0, 0.175, 1);
+    pointer-events: none;
+  }
+  .revela img { transform: scale(1.14); transition: transform 1.6s var(--ease-firme); }
+  .revela.is-visible::after { transform: scaleY(0); }
+  .revela.is-visible img { transform: scale(1); }
+  .revela .ver { z-index: 3; }
+  html:not(.js) .revela::after, .no-motion .revela::after { display: none; }
+  html:not(.js) .revela img, .no-motion .revela img { transform: none; }
 }
 
 /* ------------------------------------------------------------------
@@ -549,13 +556,15 @@
    ------------------------------------------------------------------ */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
-  .hero-media, .revela { clip-path: none !important; }
+  .revela::after { display: none; }
   .cursor { display: none; }
 }
 @layer base { picture { display: contents; } }
 
 /* Intro states: hidden only while JavaScript prepares the hero */
-.ya-visto .preloader, .no-motion .preloader, html:not(.js) .preloader { display: none; }
-.js:not(.no-motion) .hero-titulo { visibility: hidden; }
-html:not(.js) .hero-media { clip-path: none; }
+/* Hidden only while JavaScript prepares the intro and the scroll reveals */
+.js:not(.no-motion) .hero-titulo,
+.js:not(.no-motion) [data-hero-resto],
+.js:not(.no-motion) [data-header] { visibility: hidden; }
+.js:not(.no-motion) [data-reveal], .js:not(.no-motion) [data-reveal-grupo] > * { opacity: 0; }
 .campo input[aria-invalid='true'] { border-color: var(--color-delta); }

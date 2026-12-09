@@ -29,27 +29,17 @@
   }
   </script>
   <script>
-    // First visit shows the short preloader; later visits skip it.
+    // Marks JavaScript as available so the intro can prepare the hero.
     (function () {
       var d = document.documentElement;
       d.classList.add('js');
-      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduce) d.classList.add('no-motion', 'no-intro');
-      else if (sessionStorage.getItem('dt-visto')) d.classList.add('ya-visto');
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('no-motion');
     })();
   </script>
   <script type="module" src="/src/main.js"></script>
 </head>
 <body>
   <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[200] focus:bg-cal focus:text-carbon focus:px-4 focus:py-2">Ir al contenido</a>
-
-  <!-- Preloader: logo and a red level line, at most 1.5 s, first visit only -->
-  <div class="preloader" aria-hidden="true">
-    <div class="grid justify-items-center">
-      <img src="/brand/svg/deltat-isotipo-oscuro.svg" alt="" width="88" height="82" class="pre-logo">
-      <div class="barra"><span></span></div>
-    </div>
-  </div>
 
   <div class="cursor" aria-hidden="true"></div>
 
@@ -89,12 +79,12 @@
           <p class="mt-4 text-polvo">Desde los materiales hasta el traslado de equipos, con una única coordinación.</p>
         </div>
         <ul class="grid grid-cols-2 xl:grid-cols-3 gap-2">
-          <li><a class="mega-item" href="#unidades" data-ir-unidad="0"><span class="foto"><img-r src="stock/materiales/materiales-ladrillos-pila" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">01</span> <span class="titulo-s block">Materiales</span><span class="meta text-polvo">Venta mayorista para obra</span></span></a></li>
-          <li><a class="mega-item" href="#unidades" data-ir-unidad="1"><span class="foto"><img-r src="stock/construccion/construccion-steel-framing-nave" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">02</span> <span class="titulo-s block">Construcción</span><span class="meta text-polvo">Obra, mantenimiento y herrería</span></span></a></li>
-          <li><a class="mega-item" href="#unidades" data-ir-unidad="2"><span class="foto"><img-r src="stock/maquinaria/maquinaria-excavadora-obra" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">03</span> <span class="titulo-s block">Maquinaria vial</span><span class="meta text-polvo">Alquiler y movimiento de suelo</span></span></a></li>
-          <li><a class="mega-item" href="#unidades" data-ir-unidad="3"><span class="foto"><img-r src="stock/naval-fluvial/naval-draga-grua-barcaza" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">04</span> <span class="titulo-s block">Naval y fluvial</span><span class="meta text-polvo">Embarcaciones, muelles y refulado</span></span></a></li>
-          <li><a class="mega-item" href="#unidades" data-ir-unidad="4"><span class="foto"><img-r src="stock/logistica/logistica-camion-estepa" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">05</span> <span class="titulo-s block">Logística</span><span class="meta text-polvo">Transporte de cargas y equipos</span></span></a></li>
-          <li><a class="mega-item" href="#unidades" data-ir-unidad="5"><span class="foto"><img-r src="stock/energia/energia-equipo-perforacion-atardecer" alt="" sizes="92px"></img-r></span><span><span class="num text-delta">06</span> <span class="titulo-s block">Energía e industria</span><span class="meta text-polvo">Vaca Muerta y Sierra Grande</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="0"><span class="foto"><img-r src="stock/materiales/materiales-ladrillos-pila" alt="" sizes="92px" loading="eager"></img-r></span><span><span class="num text-delta">01</span> <span class="titulo-s block">Materiales</span><span class="meta text-polvo">Venta mayorista para obra</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="1"><span class="foto"><img-r src="stock/construccion/construccion-steel-framing-nave" alt="" sizes="92px" loading="eager"></img-r></span><span><span class="num text-delta">02</span> <span class="titulo-s block">Construcción</span><span class="meta text-polvo">Obra, mantenimiento y herrería</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="2"><span class="foto"><img-r src="stock/maquinaria/maquinaria-excavadora-obra" alt="" sizes="92px" loading="eager"></img-r></span><span><span class="num text-delta">03</span> <span class="titulo-s block">Maquinaria vial</span><span class="meta text-polvo">Alquiler y movimiento de suelo</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="3"><span class="foto"><img-r src="stock/naval-fluvial/naval-draga-grua-barcaza" alt="" sizes="92px" loading="eager"></img-r></span><span><span class="num text-delta">04</span> <span class="titulo-s block">Naval y fluvial</span><span class="meta text-polvo">Embarcaciones, muelles y refulado</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="4"><span class="foto"><img-r src="stock/logistica/logistica-camion-estepa" alt="" sizes="92px" loading="eager"></img-r></span><span><span class="num text-delta">05</span> <span class="titulo-s block">Logística</span><span class="meta text-polvo">Transporte de cargas y equipos</span></span></a></li>
+          <li><a class="mega-item" href="#unidades" data-ir-unidad="5"><span class="foto"><img-r src="stock/energia/energia-equipo-perforacion-atardecer" alt="" sizes="92px" loading="eager"></img-r></span><span><span class="num text-delta">06</span> <span class="titulo-s block">Energía e industria</span><span class="meta text-polvo">Vaca Muerta y Sierra Grande</span></span></a></li>
         </ul>
       </div>
     </div>
@@ -125,9 +115,11 @@
     <!-- ============================================================ Hero -->
     <section class="hero" aria-labelledby="hero-titulo">
       <div class="hero-media" data-hero-media>
-        <img src="/video/stock/hero-reel-poster.webp" alt="" fetchpriority="high" width="1920" height="1080">
-        <video class="absolute inset-0" muted loop playsinline preload="none" aria-hidden="true" data-hero-video
-               data-src="/video/stock/hero-reel-1080.mp4" poster="/video/stock/hero-reel-poster.webp"></video>
+        <div class="capa" data-hero-capa>
+          <img src="/video/stock/hero-reel-poster.webp" alt="" fetchpriority="high" width="1920" height="1080" data-hero-poster>
+          <video class="absolute inset-0 opacity-0" muted loop playsinline preload="none" aria-hidden="true" data-hero-video
+                 data-src="/video/stock/hero-reel-1080.mp4"></video>
+        </div>
       </div>
 
       <div class="relative z-10 wrap min-h-[100svh] flex flex-col justify-end pt-[calc(var(--header-h)+2rem)] pb-8 lg:pb-10">
@@ -174,10 +166,10 @@
       <div class="wrap">
         <div class="grid lg:grid-cols-[1.3fr_1fr] gap-8 items-end mb-12 lg:mb-16">
           <h2 id="unidades-titulo" class="display display-l" data-lineas>Seis unidades de negocio, una misma marca</h2>
-          <p class="bajada text-polvo lg:justify-self-end">Cada unidad funciona sola o en conjunto. Elegí por dónde empezar: abastecimiento, obra, equipos, agua, transporte o energía.</p>
+          <p class="bajada text-polvo lg:justify-self-end" data-reveal>Cada unidad funciona sola o en conjunto. Elegí por dónde empezar: abastecimiento, obra, equipos, agua, transporte o energía.</p>
         </div>
 
-        <div class="unidades" data-unidades>
+        <div class="unidades" data-unidades data-reveal>
           <article class="unidad is-activa" tabindex="0" data-unidad aria-labelledby="u1">
             <div class="unidad-foto"><img-r src="stock/materiales/materiales-ladrillos-pila" alt="" sizes="(min-width:1024px) 60vw, 100vw"></img-r><video muted loop playsinline preload="none" aria-hidden="true" class="absolute inset-0" data-src="/video/stock/materiales-excavadora-carga-volcador-720.mp4"></video></div>
             <span class="unidad-num num">01</span>
@@ -280,27 +272,27 @@
       <div class="wrap grid lg:grid-cols-[1fr_1.35fr] gap-14 lg:gap-24">
         <div class="lg:sticky lg:top-32 self-start">
           <h2 id="porque-titulo" class="display display-l" data-lineas>Un solo proveedor para la tierra, el agua y la obra</h2>
-          <p class="bajada mt-6 text-polvo-osc">DeltaT nació en la construcción y la venta mayorista de materiales. Hoy suma maquinaria, servicios navales y fluviales y nuevas áreas de logística y energía, con un mismo equipo y una misma forma de trabajar.</p>
-          <a href="#contacto" class="btn btn-linea mt-8" data-magnetic>Hablar con el equipo</a>
+          <p class="bajada mt-6 text-polvo-osc" data-reveal>DeltaT nació en la construcción y la venta mayorista de materiales. Hoy suma maquinaria, servicios navales y fluviales y nuevas áreas de logística y energía, con un mismo equipo y una misma forma de trabajar.</p>
+          <a href="#contacto" class="btn btn-linea mt-8" data-magnetic data-reveal>Hablar con el equipo</a>
         </div>
 
         <ul class="grid sm:grid-cols-2 gap-px bg-[rgb(20_19_18/0.14)] border border-[rgb(20_19_18/0.14)]">
-          <li class="bg-hormigon p-7 lg:p-9" data-dif>
+          <li class="bg-hormigon p-7 lg:p-9" data-dif data-reveal>
             <svg class="icono-linea w-14 h-14 mb-8" viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="30" width="20" height="20"/><rect x="30" y="30" width="20" height="20"/><rect x="18" y="8" width="20" height="20" class="acento"/></svg>
             <h3 class="titulo-s">Un solo proveedor</h3>
             <p class="mt-3 text-polvo-osc">Materiales, obra, equipos y servicios navales con una única coordinación. Menos intermediarios y menos llamados.</p>
           </li>
-          <li class="bg-hormigon p-7 lg:p-9" data-dif>
+          <li class="bg-hormigon p-7 lg:p-9" data-dif data-reveal>
             <svg class="icono-linea w-14 h-14 mb-8" viewBox="0 0 56 56" aria-hidden="true"><path d="M8 40a20 20 0 0 1 40 0"/><line x1="4" y1="40" x2="52" y2="40"/><line x1="28" y1="20" x2="28" y2="12" class="acento"/><polyline points="18 50 38 50"/></svg>
             <h3 class="titulo-s">Capacidad para ejecutar</h3>
             <p class="mt-3 text-polvo-osc">Personal capacitado para cada etapa: construcción, ejecución, puesta en marcha y mantenimiento.</p>
           </li>
-          <li class="bg-hormigon p-7 lg:p-9" data-dif>
+          <li class="bg-hormigon p-7 lg:p-9" data-dif data-reveal>
             <svg class="icono-linea w-14 h-14 mb-8" viewBox="0 0 56 56" aria-hidden="true"><path d="M4 38c6 0 6-4 12-4s6 4 12 4 6-4 12-4 6 4 12 4" class="acento"/><path d="M4 48c6 0 6-4 12-4s6 4 12 4 6-4 12-4 6 4 12 4"/><polyline points="10 26 28 8 46 26"/></svg>
             <h3 class="titulo-s">En tierra y en el agua</h3>
             <p class="mt-3 text-polvo-osc">Logística terrestre y fluvial para llegar a obras en el Delta y en tierra firme.</p>
           </li>
-          <li class="bg-hormigon p-7 lg:p-9" data-dif>
+          <li class="bg-hormigon p-7 lg:p-9" data-dif data-reveal>
             <svg class="icono-linea w-14 h-14 mb-8" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="30" r="20"/><polyline points="28 18 28 30 36 36" class="acento"/><line x1="22" y1="6" x2="34" y2="6"/></svg>
             <h3 class="titulo-s">Respuesta rápida</h3>
             <p class="mt-3 text-polvo-osc">DeltaT Express atiende emergencias de mantenimiento en instalaciones y edificios.</p>
@@ -315,7 +307,7 @@
       <div class="grid lg:grid-cols-2 gap-[6px]">
         <article class="nueva-area">
           <div class="fondo" data-parallax><img-r src="stock/logistica/logistica-camion-estepa" alt="" sizes="(min-width:1024px) 50vw, 100vw"></img-r></div>
-          <div class="contenido p-[var(--pad)] pb-12 max-w-xl">
+          <div class="contenido p-[var(--pad)] pb-12 max-w-xl" data-reveal>
             <span class="tag-nuevo">Nuevo</span>
             <h3 class="display display-l mt-5">Logística y transporte</h3>
             <p class="mt-4 text-cal/85">Traslado de materiales, maquinaria y equipos en camión, coordinado con nuestras entregas en obra. <span class="confirmar">tipos de camión, capacidades y zonas</span></p>
@@ -324,7 +316,7 @@
         </article>
         <article class="nueva-area">
           <div class="fondo" data-parallax><img-r src="stock/energia/energia-estepa-patagonica" alt="" sizes="(min-width:1024px) 50vw, 100vw"></img-r></div>
-          <div class="contenido p-[var(--pad)] pb-12 max-w-xl">
+          <div class="contenido p-[var(--pad)] pb-12 max-w-xl" data-reveal>
             <span class="tag-nuevo">Nuevo</span>
             <h3 class="display display-l mt-5">Energía e industria</h3>
             <p class="mt-4 text-cal/85">Presencia en Vaca Muerta (Neuquén) y Sierra Grande (Río Negro) para el sector energético e industrial. <span class="confirmar">servicios, localidades y habilitaciones</span></p>
@@ -345,9 +337,9 @@
         <div>
           <p class="titulo-s">DeltaT Express</p>
           <h2 id="express-titulo" class="display display-l mt-3 max-w-[16ch]" data-lineas>Una urgencia de mantenimiento no espera</h2>
-          <p class="mt-6 max-w-xl text-white/90">Respuesta rápida para tu edificio o instalación: electricidad, plomería, filtraciones, control de plagas, albañilería, pintura y mantenimiento general.</p>
+          <p class="mt-6 max-w-xl text-white/90" data-reveal>Respuesta rápida para tu edificio o instalación: electricidad, plomería, filtraciones, control de plagas, albañilería, pintura y mantenimiento general.</p>
         </div>
-        <div class="lg:justify-self-end grid gap-4 justify-items-start">
+        <div class="lg:justify-self-end grid gap-4 justify-items-start" data-reveal>
           <a href="https://wa.me/5491135251256?text=Hola%2C%20necesito%20una%20urgencia%20de%20DeltaT%20Express" target="_blank" rel="noopener" class="btn btn-oscuro" data-magnetic data-evento="whatsapp">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
             Escribir por WhatsApp
@@ -363,9 +355,9 @@
         <div class="grid lg:grid-cols-[1.3fr_1fr] gap-8 items-end mb-10">
           <div>
             <h2 id="proyectos-titulo" class="display display-l" data-lineas>Obras que hicimos</h2>
-            <p class="bajada mt-5 text-polvo">Fotos de obra propias. Incluye trabajos ferroviarios: pasarelas, refugios y restauración de maquinaria de vía. <span class="confirmar">si se destaca el rubro ferroviario</span></p>
+            <p class="bajada mt-5 text-polvo" data-reveal>Fotos de obra propias. Incluye trabajos ferroviarios: pasarelas, refugios y restauración de maquinaria de vía. <span class="confirmar">si se destaca el rubro ferroviario</span></p>
           </div>
-          <div class="flex flex-wrap gap-2 lg:justify-self-end" role="group" aria-label="Filtrar proyectos" data-filtros>
+          <div class="flex flex-wrap gap-2 lg:justify-self-end" role="group" aria-label="Filtrar proyectos" data-filtros data-reveal>
             <button class="filtro" aria-pressed="true" data-filtro="todos">Todos<span class="cuenta">5</span></button>
             <button class="filtro" aria-pressed="false" data-filtro="ferroviario">Ferroviario<span class="cuenta">4</span></button>
             <button class="filtro" aria-pressed="false" data-filtro="construccion">Construcción<span class="cuenta">2</span></button>
@@ -425,11 +417,10 @@
 
     <!-- ============================================================ Clients (hidden automatically if no logos) -->
     <section id="clientes" class="claro py-16 lg:py-24" aria-labelledby="clientes-titulo" data-clientes>
-      <div class="wrap mb-10 grid lg:grid-cols-[1fr_auto] gap-4 items-end">
-        <h2 id="clientes-titulo" class="display display-m">Empresas que trabajan con nosotros</h2>
-        <p class="meta text-polvo-osc"><span class="confirmar">autorización de cada cliente para mostrar su logo</span></p>
+      <div class="wrap mb-10">
+        <h2 id="clientes-titulo" class="display display-m" data-lineas>Empresas que trabajan con nosotros</h2>
       </div>
-      <div class="overflow-hidden" data-logos>
+      <div class="overflow-hidden" data-logos data-reveal>
         <div class="logos-pista" data-logos-pista>
           <img class="logo-cliente" src="/img/clientes-logos/ph-ingenieria.png" alt="PH Ingeniería" loading="lazy">
           <img class="logo-cliente" src="/img/clientes-logos/ypf.png" alt="YPF" loading="lazy">
@@ -449,8 +440,8 @@
       <div class="wrap grid lg:grid-cols-[1fr_1.1fr] gap-14 lg:gap-24">
         <div>
           <h2 id="contacto-titulo" class="display display-l" data-lineas>Contanos qué necesitás</h2>
-          <p class="bajada mt-6 text-polvo">Te respondemos con precios, plazos o una visita a obra. De lunes a viernes, de 8 a 17 hs.</p>
-          <dl class="mt-10 grid gap-6 max-w-md">
+          <p class="bajada mt-6 text-polvo" data-reveal>Te respondemos con precios, plazos o una visita a obra. De lunes a viernes, de 8 a 17 hs.</p>
+          <dl class="mt-10 grid gap-6 max-w-md" data-reveal>
             <div class="border-t border-linea pt-4">
               <dt class="meta text-polvo">WhatsApp</dt>
               <dd class="titulo-s mt-1"><a class="link-subrayado" href="https://wa.me/5491135251256" target="_blank" rel="noopener" data-evento="whatsapp">+54 9 11 3525-1256</a> <span class="confirmar text-base">número</span></dd>
@@ -466,7 +457,7 @@
           </dl>
         </div>
 
-        <form class="esquinas p-6 sm:p-10 bg-grafito-2" novalidate data-form>
+        <form class="esquinas p-6 sm:p-10 bg-grafito-2" novalidate data-form data-reveal>
           <span class="esq-b" aria-hidden="true"></span>
           <div class="grid sm:grid-cols-2 gap-7">
             <div class="campo"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" autocomplete="name" required></div>

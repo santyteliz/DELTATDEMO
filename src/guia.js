@@ -8,9 +8,7 @@ const demo = document.querySelector('[data-demo-delta]');
 const img = document.querySelector('[data-demo-delta-img]');
 function abrir() {
   if (reduce) return;
-  gsap.fromTo(img,
-    { clipPath: 'polygon(50% 26%, 50% 26%, 80% 82%, 20% 82%)' },
-    { clipPath: 'polygon(50% -60%, 50% -60%, 190% 100%, -90% 100%)', duration: 1.5, ease: 'expo.inOut' });
+  gsap.fromTo(img, { opacity: 0, scale: 1.12 }, { opacity: 1, scale: 1, duration: 2.2, ease: 'power3.out' });
 }
 demo?.addEventListener('click', abrir);
 new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { abrir(); o.disconnect(); } }, { threshold: 0.6 }).observe(demo);
