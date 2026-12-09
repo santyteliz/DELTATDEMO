@@ -57,7 +57,6 @@ function onScroll() {
   header.classList.toggle('is-hidden', !abierto && y > 400 && y > ultimoY + 2);
   if (y < ultimoY - 2) header.classList.remove('is-hidden');
   ultimoY = y;
-  $('[data-acciones-movil]')?.classList.toggle('is-visible', y > window.innerHeight * 0.7);
 }
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
@@ -82,6 +81,7 @@ function setMenuMovil(open) {
   menuBtn.setAttribute('aria-expanded', String(open));
   menuBtn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
   open ? lenis?.stop() : lenis?.start();
+  ocultarWa(open);
   document.body.style.overflow = open ? 'hidden' : '';
   if (open && !reduce) {
     gsap.fromTo($$('li', menuMovil), { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, stagger: 0.035, ease: 'power3.out', delay: 0.15 });
@@ -130,26 +130,122 @@ function cargarVideoHero() {
   v.play().catch(() => {});
 }
 
+/* Logo intro ------------------------------------------------------- */
+const introEl = $('[data-intro]');
+const introLogo = $('[data-intro-logo]');
+const headerLogo = $('[data-header-logo]');
+
+// The delta draws its outline, fills with red, and the "t" rises into place.
+function logoEntra() {
+  return gsap.timeline()
+    .to('.intro-delta', { strokeDashoffset: 0, duration: 1, ease: 'power2.inOut' })
+    .to('.intro-delta', { fillOpacity: 1, duration: 0.45, ease: 'power1.out' }, 0.72)
+    .to('.intro-delta', { strokeWidth: 0, duration: 0.3, ease: 'power1.out' }, 1)
+    .fromTo('.intro-t', { opacity: 0, y: 320 }, { opacity: 1, y: 0, duration: 0.75, ease: 'expo.out' }, 0.8)
+    .to(introLogo, { scale: 0.94, duration: 0.25, ease: 'power2.out' }, 1.35);
+}
+
+// The logo flies onto the header logo while the dark panel lifts off the page.
+function salida() {
+  const de = introLogo.getBoundingClientRect();
+  const a = headerLogo.getBoundingClientRect();
+  return gsap.timeline()
+    .to(introLogo, {
+      x: a.left + a.width / 2 - (de.left + de.width / 2),
+      y: a.top + a.height / 2 - (de.top + de.height / 2),
+      scale: (a.width / de.width) * 0.94,
+      duration: 1.15, ease: 'expo.inOut', force3D: true,
+    })
+    .to('[data-intro-fondo]', { yPercent: -100, duration: 1.15, ease: 'expo.inOut', force3D: true }, 0.08)
+    .add(() => {
+      headerLogo.style.opacity = '1';
+      introEl.remove();
+      lenis?.start();
+    });
+}
+
 async function intro() {
-  // Start only when the font and the first frame are ready (at most 1.2 s),
-  // so nothing jumps or decodes in the middle of the animation.
-  await Promise.race([
-    Promise.all([document.fonts.ready, heroPoster.decode().catch(() => {})]),
-    new Promise((r) => setTimeout(r, 1200)),
-  ]);
+  lenis?.stop();
   gsap.set(palabras, { yPercent: 115 });
+  const repetida = sessionStorage.getItem('dt-intro') === '1';
+  sessionStorage.setItem('dt-intro', '1');
+
+  // The logo plays while the font and the first frame get ready in parallel.
+  const logo = logoEntra();
+  if (repetida) logo.timeScale(1.8);
+  await Promise.all([
+    logo.then(),
+    Promise.race([
+      Promise.all([document.fonts.ready, heroPoster.decode().catch(() => {})]),
+      new Promise((r) => setTimeout(r, 2500)),
+    ]),
+  ]);
+
+  // Do all layout work now, before anything moves, then wait two frames.
+  ScrollTrigger.refresh();
+  await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
   gsap.set([heroTitulo, '[data-hero-resto]', header], { visibility: 'visible' });
 
-  gsap.timeline({ defaults: { ease: 'expo.out' }, onComplete: () => cuandoLibre(cargarVideoHero) })
-    .fromTo(heroCapa, { opacity: 0, scale: 1.12 }, { opacity: 1, scale: 1, duration: 2.2, ease: 'power3.out', force3D: true })
-    .to(palabras, { yPercent: 0, duration: 1.3, stagger: 0.05, force3D: true }, 0.25)
-    .fromTo('[data-hero-resto]', { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 1.2, stagger: 0.12 }, 0.75)
-    .fromTo(header, { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 1, clearProps: 'transform,opacity' }, 0.9);
+  gsap.timeline({ defaults: { ease: 'expo.out' }, onComplete: () => { cuandoLibre(cargarVideoHero); waEntra(); } })
+    .add(salida(), 0)
+    .fromTo(heroCapa, { scale: 1.14 }, { scale: 1, duration: 2.2, ease: 'power3.out', force3D: true }, 0.15)
+    .to(palabras, { yPercent: 0, duration: 1.3, stagger: 0.05, force3D: true }, 0.6)
+    .fromTo('[data-hero-resto]', { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 1.2, stagger: 0.12 }, 1)
+    .fromTo(header, { opacity: 0 }, { opacity: 1, duration: 0.8, clearProps: 'opacity' }, 0.55);
 }
+
+/* WhatsApp bubble ---------------------------------------------------- */
+const wa = $('[data-wa]');
+const waBoton = $('[data-wa-boton]');
+const waGlobo = $('[data-wa-globo]');
+const waAviso = $('[data-wa-aviso]');
+
+function waEntra() {
+  if (reduce) { wa.classList.add('is-lista'); return; }
+  gsap.fromTo(waBoton, { scale: 0, rotate: -120 }, {
+    scale: 1, rotate: 0, duration: 1, ease: 'back.out(1.7)',
+    onComplete: () => wa.classList.add('is-lista'),
+  });
+  if (sessionStorage.getItem('dt-wa-cerrado') !== '1') setTimeout(mostrarGlobo, 3200);
+  // Every so often the icon gives a small shake, like a new message.
+  setInterval(() => {
+    if (document.hidden || !waGlobo.hidden || wa.classList.contains('is-oculta')) return;
+    gsap.fromTo('.wa-icono', { rotate: 0 }, { keyframes: { rotate: [0, -16, 13, -9, 5, 0] }, duration: 0.9, ease: 'power1.inOut' });
+  }, 14000);
+}
+
+function mostrarGlobo() {
+  // On phones the message waits until the hero buttons are out of the way.
+  const tapaHero = !desktop.matches && window.scrollY < window.innerHeight * 0.6;
+  if (wa.classList.contains('is-oculta') || tapaHero) { setTimeout(mostrarGlobo, 2000); return; }
+  waGlobo.hidden = false;
+  gsap.fromTo(waGlobo, { opacity: 0, scale: 0.6, y: 12 }, { opacity: 1, scale: 1, y: 0, duration: 0.65, ease: 'back.out(1.6)' });
+  gsap.to(waAviso, { scale: 1, duration: 0.5, ease: 'back.out(2.5)', delay: 0.2 });
+  // A short "typing" moment, then the message.
+  setTimeout(() => {
+    waGlobo.classList.add('is-texto');
+    gsap.fromTo('[data-wa-texto]', { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power2.out' });
+  }, 1400);
+  setTimeout(() => cerrarGlobo(false), 16000);
+}
+
+function cerrarGlobo(recordar = true) {
+  if (recordar) sessionStorage.setItem('dt-wa-cerrado', '1');
+  gsap.to(waAviso, { scale: 0, duration: 0.3 });
+  if (waGlobo.hidden) return;
+  gsap.to(waGlobo, { opacity: 0, scale: 0.85, y: 8, duration: 0.3, ease: 'power2.in', onComplete: () => { waGlobo.hidden = true; } });
+}
+$('[data-wa-cerrar]').addEventListener('click', () => cerrarGlobo());
+waBoton.addEventListener('click', () => cerrarGlobo());
+waGlobo.addEventListener('click', (e) => { if (!e.target.closest('[data-wa-cerrar]')) waBoton.click(); });
+const ocultarWa = (si) => wa.classList.toggle('is-oculta', si);
 
 if (reduce) {
   gsap.set([heroTitulo, '[data-hero-resto]', header], { visibility: 'visible' });
-} else {
+  headerLogo.style.opacity = '1';
+  introEl?.remove();
+  waEntra();
+  } else {
   intro();
   // Slow drift of the hero image while it leaves the screen.
   gsap.to(heroCapa, { yPercent: 14, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
@@ -321,6 +417,7 @@ async function abrirLightbox(slug, origen) {
   void lb.el.offsetWidth; // apply the hidden state before the fade starts
   lb.el.classList.add('is-open');
   lenis?.stop();
+  ocultarWa(true);
   document.body.style.overflow = 'hidden';
   verFoto(0, true);
   $('[data-lb-cerrar]').focus();
@@ -344,6 +441,7 @@ function cerrarLightbox() {
   lb.el.classList.remove('is-open');
   setTimeout(() => { lb.el.hidden = true; lb.img.removeAttribute('src'); }, 400);
   lenis?.start();
+  ocultarWa(false);
   document.body.style.overflow = '';
   lb.origen?.focus();
 }

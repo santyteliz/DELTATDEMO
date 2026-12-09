@@ -62,13 +62,18 @@ Entregables:
 - Las fotos de stock son solo de ambientación. Las obras reales llevan sus fotos propias, sin la marca de agua del celular.
 - Energía no nombra operadoras.
 - Los datos pendientes se ven en rojo punteado como `[CONFIRMAR: ...]`:
-  - número de WhatsApp;
   - dirección;
   - horario de Express;
   - camiones y zonas de Logística;
   - servicios de Energía;
-  - si se destaca el rubro ferroviario;
-  - autorización para mostrar logos.
+  - si se destaca el rubro ferroviario.
+- El número de WhatsApp (+54 9 11 3525-1256) está confirmado y los logos de clientes se muestran con el visto bueno del cliente.
+
+## Entrada y WhatsApp
+
+- Entrada: el triángulo del logo se dibuja y se rellena de rojo, la "t" sube, y el logo vuela hasta el header mientras el fondo oscuro se levanta y aparece el hero.
+- Solo se animan transformaciones y opacidad. La medición de la página se hace antes de que empiece el movimiento y el video se carga cuando la entrada termina.
+- Burbuja de WhatsApp fija abajo a la derecha. Entra girando, tiene dos ondas suaves, a los pocos segundos muestra "escribiendo…" y un mensaje con aviso rojo, y cada tanto se sacude. Se oculta con el menú del celular y la galería abiertos.
 
 ## Calidad
 
