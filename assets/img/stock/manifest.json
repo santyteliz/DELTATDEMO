@@ -1,0 +1,641 @@
+{
+ "construccion/construccion-cctv-domo": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "construccion/construccion-cctv-poste": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "construccion/construccion-mantenimiento-operario-casco": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "construccion/construccion-obra-armaduras-altura": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.728
+ },
+ "construccion/construccion-obra-edificio-andamios": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "construccion/construccion-obra-estructura-hormigon": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.75
+ },
+ "construccion/construccion-soldadura-amoladora": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "construccion/construccion-soldadura-chispas": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.593
+ },
+ "construccion/construccion-soldadura-soldador": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "construccion/construccion-steel-framing-estructura": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.563
+ },
+ "construccion/construccion-steel-framing-nave": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "construccion/construccion-vigas-acero": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.563
+ },
+ "empresa/empresa-cascos": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "empresa/empresa-plano-azul": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.809
+ },
+ "empresa/empresa-planos-mano": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.563
+ },
+ "empresa/empresa-textura-chapa-acero": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.561
+ },
+ "empresa/empresa-textura-hormigon-2": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.75
+ },
+ "empresa/empresa-textura-hormigon": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "empresa/empresa-textura-oxido": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "energia/energia-bombeo-atardecer": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.75
+ },
+ "energia/energia-bombeo-campo": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.76
+ },
+ "energia/energia-bombeo-silueta": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.684
+ },
+ "energia/energia-ducto-bosque": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "energia/energia-ducto-montana": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.67
+ },
+ "energia/energia-equipo-perforacion-atardecer": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "energia/energia-estepa-fauna": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.598
+ },
+ "energia/energia-estepa-patagonica": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "energia/energia-ruta-patagonia": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.665
+ },
+ "hero/hero-edificio-obra-nocturna": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.778
+ },
+ "hero/hero-excavadoras-silueta-atardecer": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.751
+ },
+ "hero/hero-gruas-crepusculo": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.562
+ },
+ "hero/hero-obra-aerea-atardecer": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.563
+ },
+ "hero/hero-obra-aerea-grua": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.563
+ },
+ "logistica/logistica-camion-estepa": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.668
+ },
+ "logistica/logistica-camion-ruta-aereo": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.563
+ },
+ "logistica/logistica-camion-ruta-atardecer": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "logistica/logistica-camiones-silueta": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.627
+ },
+ "logistica/logistica-carreton-cargadora": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "logistica/logistica-carreton-excavadora": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.619
+ },
+ "logistica/logistica-volcador-descarga-arena": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.75
+ },
+ "maquinaria/maquinaria-compactador-atardecer": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "maquinaria/maquinaria-compactador-ruta": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "maquinaria/maquinaria-excavadora-horizonte": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.562
+ },
+ "maquinaria/maquinaria-excavadora-obra": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.75
+ },
+ "maquinaria/maquinaria-excavadora-piedra": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.665
+ },
+ "maquinaria/maquinaria-motoniveladora-detalle": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "maquinaria/maquinaria-motoniveladora": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "maquinaria/maquinaria-retroexcavadora": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "materiales/materiales-aridos-arena": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "materiales/materiales-aridos-piedra-partida": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.669
+ },
+ "materiales/materiales-cementicios-bloque-mortero": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "materiales/materiales-cementicios-cuchara-mortero": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.671
+ },
+ "materiales/materiales-hierros-barras": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "materiales/materiales-hierros-malla-en-obra": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.664
+ },
+ "materiales/materiales-ladrillos-detalle": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "materiales/materiales-ladrillos-pila": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "materiales/materiales-pisos-porcelanato-bano": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "materiales/materiales-pisos-porcelanato-gris": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "materiales/materiales-plomeria-canos-acopio": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "materiales/materiales-plomeria-canos-instalacion": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.662
+ },
+ "naval-fluvial/fluvial-buque-carga-rio": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "naval-fluvial/fluvial-muelle-juncos-2": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "naval-fluvial/fluvial-muelle-juncos": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "naval-fluvial/fluvial-rio-aereo": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.563
+ },
+ "naval-fluvial/fluvial-rio-meandros-aereo": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "naval-fluvial/naval-astillero-buque": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "naval-fluvial/naval-casco-dique-seco": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.664
+ },
+ "naval-fluvial/naval-casco-marcas-calado": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.562
+ },
+ "naval-fluvial/naval-draga-grua-barcaza": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.63
+ },
+ "naval-fluvial/naval-draga-refulado": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.667
+ },
+ "naval-fluvial/naval-puerto-buques": {
+  "widths": [
+   640,
+   1024,
+   1600,
+   2400
+  ],
+  "ratio": 0.668
+ }
+}

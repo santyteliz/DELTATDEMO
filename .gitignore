@@ -1,0 +1,21 @@
+# Heavy source files kept only on the local machine
+_raw/
+assets/img/stock/_master/
+assets/video/stock/_master/
+assets/img/descartadas/
+assets/img/cliente-otras/hero-animado-unidades-sitio-actual.gif
+
+# Build and dependencies
+node_modules/
+dist/
+.vercel/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Secrets
+.env
+.env.*
